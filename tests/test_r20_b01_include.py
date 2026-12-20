@@ -63,6 +63,17 @@ class IncludeLookahead(unittest.TestCase):
                 with self.subTest(child=child, nested=nested):
                     self.check('include "A"\n' + rest, child, nested=nested)
 
+    def test_nested_include_at_eof_reads_the_parent_continuation(self):
+        sources = {"Middle.galaxy": 'include "A"', "A.galaxy": "int Number(){return 1;}"}
+        compiler = GalaxyCompiler(strict_includes=True, include_resolver=lambda n: (n, sources[n]))
+        # With a single LF the next lookahead is the 'i' in 'int', which
+        # joins the child's first token. CRLF leaves whitespace instead.
+        for gap, codes in (("\n", ["e_syntaxError"]), ("\r\n", []), ("\n\n", [])):
+            with self.subTest(gap=gap):
+                result = compiler.compile("Main.galaxy", 'include "Middle"' + gap + 'int Use(){return Number();}')
+                self.assertEqual([e.code for e in result.errors], codes)
+                self.assertEqual(result.compile_verified, not codes)
+
     def test_exhausted_frames_do_not_shorten_the_scanner_window(self):
         sources = {"A.galaxy": 'include "B"', "B.galaxy": 'include "C"',
                    "C.galaxy": 'include "D"', "D.galaxy": "int x"}

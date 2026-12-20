@@ -22,7 +22,9 @@ class CompilationEvidence(unittest.TestCase):
         (doc / "DocumentInfo").write_text("<DocInfo/>")
         (doc / "Lib.galaxy").write_text("int X;")
         source = doc / "MapScript.galaxy"
-        self.enterContext(patch("galaxy_script_compiler.backend._MAP_RECORDS", True))
+        records = patch("galaxy_script_compiler.backend._MAP_RECORDS", True)
+        records.start()
+        self.addCleanup(records.stop)
         for limit, reason in (("CAPTURE_LIMIT", "capture_budget"), ("RECORD_LIMIT", "record_budget")):
             with self.subTest(limit=limit), patch("galaxy_script_compiler.record_emit." + limit, 0):
                 probe = GalaxyCompiler(layout_backend="records").compile("main", "int F(){return 7;}")

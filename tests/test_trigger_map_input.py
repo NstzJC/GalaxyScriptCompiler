@@ -21,7 +21,7 @@ class TriggerMapInputTests(unittest.TestCase):
     def setUp(self):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
-        self.map = Path(directory.name) / 'Test.SC2Map'
+        self.map = Path(directory.name).resolve() / 'Test.SC2Map'
         self.map.mkdir()
         (self.map / 'DocumentInfo').write_bytes(b'<DocInfo/>')
 

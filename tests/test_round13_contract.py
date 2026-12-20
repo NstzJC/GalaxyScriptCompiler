@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from galaxy_script_compiler import BattleNetLibraries, OfficialLibraries, check_code, check_file, require_inputs
 from galaxy_script_compiler.compare_coverage import compare_coverage
@@ -37,6 +38,14 @@ class InputScopeTests(unittest.TestCase):
     def test_casefold_collision_is_rejected_only_for_an_observed_member(self):
         (self.map / "ss.galaxy").write_bytes(b"void F(){}")
         (self.map / "ß.galaxy").write_bytes(b"void G(){}")
+        # Some macOS volumes treat both names as the same directory entry.
+        # Supply the missing directory entry only there. Use the real reader
+        # and the same ambiguity assertions on every filesystem.
+        if (self.map / "ss.galaxy").samefile(self.map / "ß.galaxy"):
+            members = {p.name for p in self.map.iterdir()} | {"ss.galaxy", "ß.galaxy"}
+            listing = patch("galaxy_script_compiler.map_source.member_names", return_value=sorted(members))
+            listing.start()
+            self.addCleanup(listing.stop)
         self.assertTrue(check_file(str(self.map)).compile_verified)
         self.entry.write_bytes(b'include "ss"')
         with self.assertRaisesRegex(ValueError, "Ambiguous map member"):

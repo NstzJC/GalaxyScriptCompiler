@@ -22,7 +22,8 @@ class IndexedDepot(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        self.base = Path(tmp.name)
+        # Match the canonical project root supplied by OfficialLibraries.
+        self.base = Path(tmp.name).resolve()
         self.registry = self.base / "lib"
         self.depot = self.base / "cache"
         self.index = self.registry / "depot-index"

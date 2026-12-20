@@ -60,7 +60,8 @@ class RecoveryTests(unittest.TestCase):
     def setUp(self):
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        self.base = Path(tmp.name)
+        # The editor log records the canonical path, not a runner's temp alias.
+        self.base = Path(tmp.name).resolve()
         self.cache = self.base / "Depot"
         self.map = self.base / "Test.SC2Map"
         self.map.mkdir()

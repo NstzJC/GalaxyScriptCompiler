@@ -15,7 +15,7 @@ class OfflineTools(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
-        self.root = Path(tmp.name)
+        self.root = Path(tmp.name).resolve()
         self.doc = self.root / "Probe.SC2Map"
         self.doc.mkdir()
         self.info = self.doc / "DocumentInfo"

@@ -278,7 +278,9 @@ class OfficialLibraryTests(unittest.TestCase):
         info.write_text("<DocInfo/>", encoding="utf-8")
         a.write_text("int Number(){ return 1; }", encoding="utf-8")
         mid.write_text('include "A"', encoding="utf-8")
-        b.write_text('include "Middle"\nint Use(){return Number();}', encoding="utf-8")
+        # Middle ends at the closing quote. Its nested include consumes a
+        # continuation byte, so the outer line ending is part of the fixture.
+        b.write_bytes(b'include "Middle"\r\nint Use(){return Number();}')
         for scripts in ([a, b], [b, a]):
             result = check_files(scripts, document_info=info, strict_includes=True)
             self.assertTrue(result.verified)

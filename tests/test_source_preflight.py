@@ -89,7 +89,9 @@ class ProjectPreflightTests(unittest.TestCase):
         }), encoding="utf-8-sig")
 
     def test_same_project_before_and_after_restoring_a_dependency(self):
-        self.entry.write_text('include "Outer"\nvoid InitMap(){ FromLib(); DebugInt("bad"); }', encoding="utf-8")
+        # The nested include in Outer ends at EOF. Preserve the exact bytes
+        # around the include when changing only the argument below.
+        self.entry.write_bytes(b'include "Outer"\r\nvoid InitMap(){ FromLib(); DebugInt("bad"); }')
         outer = self.libs / "Outer.galaxy"
         outer.write_text('\ninclude "Inner"', encoding="utf-8")
         rc, result = run_cli("--project", self.project)
@@ -112,7 +114,7 @@ class ProjectPreflightTests(unittest.TestCase):
         inner = self.libs / "Inner.galaxy"
         self.assertIn(str(inner), missing["attempted_paths"])
 
-        self.entry.write_text('include "Outer"\nvoid InitMap(){ FromLib(); DebugInt(1); }', encoding="utf-8")
+        self.entry.write_bytes(b'include "Outer"\r\nvoid InitMap(){ FromLib(); DebugInt(1); }')
         rc, result = run_cli("--project", self.project, "--no-strict")
         self.assertEqual((rc, result["status"], result["verified"]), (0, "incomplete", False))
         self.assertEqual([x["name"] for x in result["dependencies"]["inferred_externs"]], ["FromLib"])

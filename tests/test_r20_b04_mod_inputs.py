@@ -10,7 +10,7 @@ class PhysicalLibraryTests(unittest.TestCase):
     def setUp(self):
         scratch = TemporaryDirectory()
         self.addCleanup(scratch.cleanup)
-        root = Path(scratch.name)
+        root = Path(scratch.name).resolve()
         self.child = root / "Child.SC2Map"
         self.mod = root / "Mods/Test.SC2Mod"
         self.overlay = root / "Mods/Overlay.SC2Mod"
