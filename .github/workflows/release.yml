@@ -1,0 +1,55 @@
+name: Publish GalaxyScriptCompiler
+
+on:
+  push:
+    tags: ['v0.7.0']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and verify the tagged distribution
+        run: |
+          set -euo pipefail
+          test "v$(python -c 'from galaxy_script_compiler import __version__; print(__version__)')" = "$GITHUB_REF_NAME"
+          python tools/source_archive.py --out dist
+          python -m pip wheel --no-deps --wheel-dir dist .
+          python -m pip install --no-deps --no-index dist/*.whl
+          python -I tests/smoke_installed.py
+          cd dist
+          sha256sum *.whl *.zip > SHA256SUMS.txt
+          cp "../.github/releases/$GITHUB_REF_NAME.md" notes.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distribution
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: distribution
+      - name: Publish the verified wheel and source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "GalaxyScriptCompiler $GITHUB_REF_NAME" --notes-file notes.md \
+            *.whl *.zip SHA256SUMS.txt
