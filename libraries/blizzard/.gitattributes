@@ -1,0 +1,6 @@
+# Preserve the original bytes used by the CASC content keys and SHA-256 hashes.
+*.galaxy -text
+*.SC2Lib -text
+*.TriggerLib -text
+TriggerStrings.txt -text
+Triggers -text

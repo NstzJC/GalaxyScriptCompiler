@@ -1,0 +1,674 @@
+{
+  "build": "B98370-WIN",
+  "casc_build_key": "bb10ee62e9cf3678dfa74233d5657757",
+  "entry_libraries": [
+    "TriggerLibs/NativeLib.galaxy",
+    "TriggerLibs/LibertyLib.galaxy",
+    "TriggerLibs/VoidCampaignLib.galaxy",
+    "TriggerLibs/VoidCampaignUILib.galaxy",
+    "TriggerLibs/CampaignLib.galaxy",
+    "TriggerLibs/SwarmLib.galaxy"
+  ],
+  "files": {
+    "TriggerLibs/AI.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "5abbf4d77811ab17423622ef9d4f5743",
+      "sha256": "422b93d2f8650ec4fe8e1729acf59defb61cd987efa609f3a7d970b25e3ed4eb"
+    },
+    "TriggerLibs/BaseAI.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "ea111aab1afe29003ac9527f80421852",
+      "sha256": "3b4c1793e5a80263d3860447806613426bfaf79b05e73b6c84320bccafbd766e"
+    },
+    "TriggerLibs/CampaignLib.galaxy": {
+      "package": "campaigns/libertystory.sc2campaign/base.sc2data",
+      "content_key": "e97731c759e635df33e61e0e83697d2b",
+      "sha256": "1c74ef7ba281008044af108f1a38ef13719f24236b0fa94c6eff759933c5227d"
+    },
+    "TriggerLibs/CampaignLib_h.galaxy": {
+      "package": "campaigns/libertystory.sc2campaign/base.sc2data",
+      "content_key": "840005cec2423292adbc592cfb459531",
+      "sha256": "b09067cf97394b34cfd09f4751db23eb49ec9bc59bfbe52daadb54829b180bd9"
+    },
+    "TriggerLibs/GameData/Abil.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "1f76c7ca181f6f315d77f33f31d06582",
+      "sha256": "b22988a3de79bc507f564d623e2a86484e50e1a921855e5dad15fce1b743dfd3"
+    },
+    "TriggerLibs/GameData/Accumulator.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "52b1bd6ce98cac23d72fbf032b946ffb",
+      "sha256": "8f9e8a8384b773e6832719a891d22a146f4cb11dad8c43dce4cb19b4e883bb8d"
+    },
+    "TriggerLibs/GameData/Achievement.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "0d3af48530fe5f97950512db14aaa246",
+      "sha256": "9a657d50d15e2467425f6a33f8dad886989ba951ea505448bf3575e50a41d307"
+    },
+    "TriggerLibs/GameData/AchievementTerm.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "d5bc04731794d494089aa1ffcd7c8701",
+      "sha256": "e9753a540d4aac1f2608e5b01de040cc280f4dd1656d8487c58ff53bb19edee3"
+    },
+    "TriggerLibs/GameData/Actor.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "a56533ab5ce37448b61b66c02101283b",
+      "sha256": "294e880b22485b661cd12df632ef327822da2e4c777e75d016663a2113033cea"
+    },
+    "TriggerLibs/GameData/ActorSupport.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "57fd18b4b545ee882f22c51e3489c417",
+      "sha256": "3095c1c3c774eba16adc8045aca3733ed1b94051b2db670b7b6fa4347a8a4cdc"
+    },
+    "TriggerLibs/GameData/Alert.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b23308daa293b1984fc47df64c59f923",
+      "sha256": "4058db98c8594d1b4133ba48256a0abead0992e80823db458b294bea242ee2c0"
+    },
+    "TriggerLibs/GameData/ArmyCategory.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "1db4ede4fc4a3489978a89523d550f63",
+      "sha256": "4bb99cbee20dffeff47ffe45027c6cadc7fb85b3ee325927186ad71c40796940"
+    },
+    "TriggerLibs/GameData/ArmyUnit.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "700702a63b5212828bc334a0a9d85c80",
+      "sha256": "333620a7ca8b2bda858e0ce07b85e8175df0557424aeef021bb7c937cdd1fe6a"
+    },
+    "TriggerLibs/GameData/ArmyUpgrade.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "6209ebe49264f92a3fa86c4d04139081",
+      "sha256": "c8b5e5bc21043554b26a45e64b09a6535b54da198007e0b2b219f362d77b7b9e"
+    },
+    "TriggerLibs/GameData/Artifact.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "beb88cc2628031f0bf6bbb7ca79fd7d3",
+      "sha256": "d5ae751a422e611b39e454950bce4f5732bd54def6195b8e5d26ceeecf9c166e"
+    },
+    "TriggerLibs/GameData/ArtifactSlot.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "d9dc9b5a7a04940a621a13315b4c0907",
+      "sha256": "7f4bdd7ab55946970f4022ba0e1112f3ff51bf40994a313715d0197e594d8de4"
+    },
+    "TriggerLibs/GameData/AttachMethod.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c58b47cd5576ecccdbb2a094bee0357b",
+      "sha256": "bc721cd978639f0bfece0ec56f64ac470c35c12fee3e34a8824a5f0629b4b92a"
+    },
+    "TriggerLibs/GameData/BankCondition.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "bd1a0be48a188aeec77c15584956e563",
+      "sha256": "632ffec5bfe2065b5fd7b6f30fbf8dda4dc3f0fcb04d5363ae3a18fbb2983279"
+    },
+    "TriggerLibs/GameData/Beam.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "592f0614e3d192566bf38652e8043314",
+      "sha256": "fa12f56d318dd654d5df5908450db5e9fd19f0acaf303e3b3f64f41e906931a8"
+    },
+    "TriggerLibs/GameData/Behavior.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "86933b67d92ab74405f43d71100dbd7c",
+      "sha256": "a2a0eed06863e272b2bfd660e7741a152afd5cff630c4c227e1e6b2cd4c0499d"
+    },
+    "TriggerLibs/GameData/Boost.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "a6bab474542871b2bf13b8b5d855052d",
+      "sha256": "5d7a476ad69243efb4919d3cfc1503cb171f0f0c651f5d57f259297779791aca"
+    },
+    "TriggerLibs/GameData/Bundle.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "7a1f74619f66edd3129b38272bf5d792",
+      "sha256": "69ba76a6342e921ecdac225dd47744761dd889757971deda8ca3a0d51f347055"
+    },
+    "TriggerLibs/GameData/Button.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "5e7e897cecafcd8aa138147e7cb0793b",
+      "sha256": "742dbb48417cdb3784907e5ae09a5f2147175bb07ce42b8afd4615ee281e8627"
+    },
+    "TriggerLibs/GameData/Camera.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "cbfff10a84653be876044657003c1986",
+      "sha256": "f32f3df0c4e834f7bceaaa836b6c82e8d5235a1850765edcc0880bf1f900e852"
+    },
+    "TriggerLibs/GameData/Campaign.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "51f4c5039e2a7995d8de9341de60cc93",
+      "sha256": "feb5f19123ed93efe751c3810424f884573ce710f4917cbae637e6d889eb0fae"
+    },
+    "TriggerLibs/GameData/Character.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "2ac6d8983f8f1810154352ec39fb44e8",
+      "sha256": "9e5618627716ef28563bd644f9e035692344ec4b8a5549b2603743bd1f2cba6f"
+    },
+    "TriggerLibs/GameData/Cliff.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "87d9492cf3080cf90b4653142c3f84b1",
+      "sha256": "3608a7b8ffedc02a3c654388ea71e83a998a3d40923e62b1b192d66658315e76"
+    },
+    "TriggerLibs/GameData/CliffMesh.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "9f9537a73e1274b6426aa545df117722",
+      "sha256": "138f11e74c733e0241d6ad29bd70c4c841181876e3243b734431a1e2697d01d2"
+    },
+    "TriggerLibs/GameData/ColorStyle.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "49773ef78cfd6980ece8ca3a6b02703b",
+      "sha256": "8c64927ac02e659323662f47a1802a8e3011090fef89cdb3c7e380a43c3ac78e"
+    },
+    "TriggerLibs/GameData/Commander.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "baf8db9c9c75b539f68f39c16debaa8e",
+      "sha256": "7a37834795eeaa3e09f68e1581f51aef8386b587f4ad2b5649503f1e95ed543b"
+    },
+    "TriggerLibs/GameData/Config.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "108a6892860b01ba1077ea6f328e1527",
+      "sha256": "96dbd4604b874e99ede0a888c412dfeca0188c837cff052546c90f2e03730a75"
+    },
+    "TriggerLibs/GameData/ConsoleSkin.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "9ea96d5614b3943ff138e20130be3c24",
+      "sha256": "6b7748d96122cde1209fc6d3e2fdeae7b65e0f1479448b330c244fa32bb5e513"
+    },
+    "TriggerLibs/GameData/Conversation.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "91a063d700556a6351bf622e835eb8a6",
+      "sha256": "e9a4482e9c686d5569aa6137108ef6a9830d66664bfcacfe428e4f3adaf2ce62"
+    },
+    "TriggerLibs/GameData/ConversationState.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "822898ada2cefd7fa018a64fd3e27f01",
+      "sha256": "fe478247b8a367b23da9d9f6ea984a28b15122817695b867ee5920b3384ed7be"
+    },
+    "TriggerLibs/GameData/Cursor.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "f3a9a461070d471be9a71bc14424b1a0",
+      "sha256": "1d088d9dd79ca240379887c266fbb82c0f6e89387f5070cb9a023bc44cb54fa4"
+    },
+    "TriggerLibs/GameData/DataCollection.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "078894a9d8aff89a52fcd44f7409d787",
+      "sha256": "45f0f5568c93203afe4051e3abb580bd1b08a4200459cc32010043514ce17850"
+    },
+    "TriggerLibs/GameData/DataCollectionPattern.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "0e48cdf5f59a2d756fd8750f40ee1a6f",
+      "sha256": "a685469c7cd1a7238b52d42a0c0402178d1bdd2961463e0d0a1c68f559fd6b10"
+    },
+    "TriggerLibs/GameData/DecalPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "4ae19f4332a5c7c60ee26fdb985ba695",
+      "sha256": "9485cef27db5e9e92a850d3f2e716132ca7470a55b5040dcc750578f1bf27473"
+    },
+    "TriggerLibs/GameData/DSP.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "bf9b8e0696b920ecf54e2572544a9e70",
+      "sha256": "233b2d166d2dde54e9e25e8d9c356e3d39507b83cc5a1bc6967ca94ad134d8e8"
+    },
+    "TriggerLibs/GameData/Effect.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "e1ce69eaead3728270071ca1690918d3",
+      "sha256": "fc84003d46ff2f86edf5960ce906dedcf032126c0a5901331449d5014f40cd13"
+    },
+    "TriggerLibs/GameData/Emoticon.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3caabda9975295ad1655e22fe868b5bb",
+      "sha256": "98158c74075fa3c50435eb9c0a3076706a849324e2eaa58be6b6d5b84d2756b4"
+    },
+    "TriggerLibs/GameData/EmoticonPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "7d1b45c190a68a3c47b96ec862aa6ccc",
+      "sha256": "c456b769546334c2514323bafb08507ea7467c6ed1f83f5184dd160517cc3e55"
+    },
+    "TriggerLibs/GameData/Error.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "214e54bbaecc3bd462fe461e5a1909d6",
+      "sha256": "e7b454e2cea47053c96167e74fe4838d468fa98d97b80d51b0f04d1d263877d9"
+    },
+    "TriggerLibs/GameData/Footprint.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "2487dd67193c4324bfe1bddd35f60139",
+      "sha256": "c6b95dfcfd27835fea16d4240de0a2499fb339ec68f152a64b481914042fd631"
+    },
+    "TriggerLibs/GameData/FoW.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "eef11bc0dd433d78ee179132416e5661",
+      "sha256": "bd8086c50ee87c8bf541bf4ed417ff51c94ad85fec2aa1354f312ba176c1b7e6"
+    },
+    "TriggerLibs/GameData/Game.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "6dc9fc93880828e564b074d65cc13601",
+      "sha256": "bf8718a261f43250aa86c18f210b9fc8394ab9180e1476c1fc09e8043703d644"
+    },
+    "TriggerLibs/GameData/GameData.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "84b539ac70331b3539cd434a26ef93ca",
+      "sha256": "e7de7913f41637fa27f9af999ec368ed1b7eb7cc1fd0ef8710dfeffa6eb50751"
+    },
+    "TriggerLibs/GameData/GameDataAllNatives.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "0a8014976067b09b86c3d114a49020a1",
+      "sha256": "b9d21e6362a9b14a48f02a0404b4e127ff69fd27c496411860fc74c993dc4eb5"
+    },
+    "TriggerLibs/GameData/GameUI.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "e7489e80b79e6b17a089006984b4b513",
+      "sha256": "ea6b3767b69fa48e4ae91799e027d2b7f29d0112f5461dc4b966b2bc320cf8a9"
+    },
+    "TriggerLibs/GameData/Herd.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "623e14f7be2a89ccf4fd33c9573cc823",
+      "sha256": "d9baef110c36b3aae45db31389aaa41cbd3de2f5d1e8c1124eb54d431d102ab3"
+    },
+    "TriggerLibs/GameData/HerdNode.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c97d3d38264328a44a284959717054aa",
+      "sha256": "c9be253158bcc0992fd90de39067d477a3abfffce0e4b3fc7e5bc6c1b7dce4c2"
+    },
+    "TriggerLibs/GameData/Hero.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "1565bf6f4833b81a0c5d28a09f6728c3",
+      "sha256": "5e21bf9423965fc96886ad4dbf0c47151543925220f98ed479fecb1b6b868e0b"
+    },
+    "TriggerLibs/GameData/HeroAbil.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c47963259360374cff7041647b262727",
+      "sha256": "a1e4fd8ec5464e6b33dd13d2d287bb0ff2f172baa1f4f5b2d3d9f2c29bcca479"
+    },
+    "TriggerLibs/GameData/HeroStat.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "8507be42323debb3566d7dd972eb6699",
+      "sha256": "173d8bf78020c234796d75fa56b45a2d5eb7e7a0f34d3ad93c0b547330325a39"
+    },
+    "TriggerLibs/GameData/Item.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "fbbb6690e27e61744b9874ee8894b3c7",
+      "sha256": "6decf2028c3d53161873ebe90c0dd8272341eb1eb8d451471e89097dbc5e0606"
+    },
+    "TriggerLibs/GameData/ItemClass.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "83d571000546f99865ba0e25305c4fa1",
+      "sha256": "bb25e65420c6685983eccafd6729f0f6bbada3cdb86166b859bfa64435c0a8e9"
+    },
+    "TriggerLibs/GameData/ItemContainer.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "03e2cb05f95a1b6c212a70910870d7cc",
+      "sha256": "25332ac84d5e779f4fac530b927bc33ce521cc43fb4fe5e48f50f606a231c760"
+    },
+    "TriggerLibs/GameData/Kinetic.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "ca247448a9d81ec060671b4aaea89da9",
+      "sha256": "65a74a92344eae928bea0fc2a8df8da4fee54cd3eb6c8c8e6b92fa6f18468924"
+    },
+    "TriggerLibs/GameData/LensFlareSet.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "31db6d1c0cf4bd6ea59cd20203341c45",
+      "sha256": "fced127fad5641810370be069220cfe33f2c26fd04a4a543c1e8e4ee9745634a"
+    },
+    "TriggerLibs/GameData/Light.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "50b099eb7950f83a294a37dfcc3f78d7",
+      "sha256": "b95e3a909829d972fd13ddddf085459c350103a4137f221e30e1da3970c8aa18"
+    },
+    "TriggerLibs/GameData/Location.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "79a9b0d64ca9529d0198dec9299e41d7",
+      "sha256": "85fe63cebb218b36f6aa6ecbecd5c5dbbfe9515dedafec16feae073228ded744"
+    },
+    "TriggerLibs/GameData/Loot.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "fdbfb7a2a88c9f58ae22f1cd7607d2d2",
+      "sha256": "25db27cea1efeaba4d0a2551091f6fbd21cd6a2523e19d51171c4c9171fc5a76"
+    },
+    "TriggerLibs/GameData/Map.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "9480a1e0a9445ced24dfde983f6e58b5",
+      "sha256": "e0223757055f97853f8bb08e958e090ad487044032dffa45a522801442e224d3"
+    },
+    "TriggerLibs/GameData/Model.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "1099e714bf99b6693f87f4d7a931d9c6",
+      "sha256": "557e27b6e6d7815ce77d94efe22319e1c034317c1c4ae354684e68c2471c33e6"
+    },
+    "TriggerLibs/GameData/Mount.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "4493d32cdc1965143a2f642aeabd7eef",
+      "sha256": "8b8d81c17cae76bd60930897c8549ae69a3c16bef876142a99a7305f315fe2af"
+    },
+    "TriggerLibs/GameData/Mover.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b526e5ab58d661bdc6721e754a17366b",
+      "sha256": "99e737e12b36c62a80e271b233f921f0784453d44d8e9e600eec442878cde2ce"
+    },
+    "TriggerLibs/GameData/Objective.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "6f78252fe53066ca104e1ffa74549a6f",
+      "sha256": "3602ebbc7351411caaf83465d7bd4b00bc1546be3fdc2e52dd5a92ee7dfb8104"
+    },
+    "TriggerLibs/GameData/PhysicsMaterial.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "760d87237778c3c5899d09ae27841172",
+      "sha256": "a5cc6d4ea2b8572dffbe65407871eccd64902b1a8f8c6c75af7dbac440c504bb"
+    },
+    "TriggerLibs/GameData/Ping.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "9ca7314d2ec8e38e06ce0cddd9620adc",
+      "sha256": "43fe964b4aab914bc9c3abb3c7d10144d9b2d3eefad289af5d9e41a9a4e04bc9"
+    },
+    "TriggerLibs/GameData/PlayerResponse.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "99fe50068b23c22fd03a58e88fbd89cc",
+      "sha256": "52fa3cf6e337bbd1446127a483da85d9c19a336032a685cb6c113b3d59c89029"
+    },
+    "TriggerLibs/GameData/PortraitPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "eb0d4a9e14a8d24aae15e4ff1bedd6c8",
+      "sha256": "01655c9ded7b61fb5f4b6c313e76f5a3bcdc62d6df32830bad2252ecebbb6f82"
+    },
+    "TriggerLibs/GameData/Preload.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "51c8ac7e92e0d54ec2975a74e53cf1d9",
+      "sha256": "b693c7c2aadc06e734db4cfafd2ec53aa7c38fea0d1a3613aaa890a4264c07e1"
+    },
+    "TriggerLibs/GameData/PremiumMap.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3e05106218d957b75c94d34acbf3e5b2",
+      "sha256": "0cf85334a3648d6ee0bddeb073b04feee7da9657f142202fe6e74e4050aab6d2"
+    },
+    "TriggerLibs/GameData/Race.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b7171ecf323c9bcbaf9391b445c87987",
+      "sha256": "84ef7f3d628e7d2ddae8cdd7ff169fd51eed1862b034bf218d4d3428a8d39dbe"
+    },
+    "TriggerLibs/GameData/RaceBannerPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3bfd450fcd4148a81d062100117a8cad",
+      "sha256": "95286987c0681fa19cb148ee2d68457a3ff52a9b256ec5aa96509f487246fd71"
+    },
+    "TriggerLibs/GameData/Requirement.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b01ad1be35623aec8c8994711d50633e",
+      "sha256": "7a4ec2ec7cea9906811b37a4fb8785698cbc638554395a67f60e209925f51488"
+    },
+    "TriggerLibs/GameData/RequirementNode.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "5726904cae4ec2156911e9bfcb33aa07",
+      "sha256": "a0f58cbf4c1e4e6c9510ea2e6f83467a71c9cca6b55b16a5523cd14bc65b76f6"
+    },
+    "TriggerLibs/GameData/Reverb.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b9918029fde42ea33efb5cadc668e260",
+      "sha256": "22533ab5c832b429c6908a45a3771de2e1af29c6c24c1b3c2f68ade583b291d3"
+    },
+    "TriggerLibs/GameData/Reward.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "6e00266c1948179f97cc12d13f3dfd19",
+      "sha256": "a3a917b46f9fd47562f2e9a1139eac6dfc230ea3662fbef83662bfdd6b3255f0"
+    },
+    "TriggerLibs/GameData/ScoreResult.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "a335c06f41a00b030e0a420c2b98f8bb",
+      "sha256": "d28d3377271ffe1199e9b9ef05e3bdc1a5f6639b1aa331e5d24c9a598934fb97"
+    },
+    "TriggerLibs/GameData/ScoreValue.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c8f0855880dae0f72ae51afe1b07f833",
+      "sha256": "e97b054793b3496da1bce5583d648b32bf20b1ada46f096e87e8a19af64c980c"
+    },
+    "TriggerLibs/GameData/Shape.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "40908383e5ab3cbb6d9342889fb509c4",
+      "sha256": "dc0d0d72ac6aa59ab2929c04aa5f0ebf922558d550b00f3301063fac8b3a6e2e"
+    },
+    "TriggerLibs/GameData/Skin.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "4c46dadb78e0ad705e3665e722542da5",
+      "sha256": "fda5c2a2e800b9811c37b2b197787b177a0fabf2850777520275b47db43e030f"
+    },
+    "TriggerLibs/GameData/SkinPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "57a38863d05fd73913fb693309a68b27",
+      "sha256": "c664004cde2de3e4705cb85d0c2110c7495808323cc9d8c5092c54374ccbd947"
+    },
+    "TriggerLibs/GameData/Sound.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "65ff180c9f27109fc8e584c9840d1dfc",
+      "sha256": "6ec6a12eaa7588e73c9dbce2277ecf8d127283db97f3e41a46c4a51472d93375"
+    },
+    "TriggerLibs/GameData/SoundExclusivity.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3352658e4b50ba822ad9784f30efebc5",
+      "sha256": "9c22e7712b50bf7f332b2d8a249a3e383d811b08c6cfdce9c462e44963a1a104"
+    },
+    "TriggerLibs/GameData/SoundMixSnapshot.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b4ca20b739070369e52015179bbfcb96",
+      "sha256": "ed68e5ab9ff91b0eace9a4d4e1f97b7901198f05e4283efc67db6fae68d2385d"
+    },
+    "TriggerLibs/GameData/Soundtrack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "16866049b66660a1054ce4dc03efd794",
+      "sha256": "c9bbd0758f9b720fd7e2973b28c144b2d6b04102796bfaad1facbea97e8132ca"
+    },
+    "TriggerLibs/GameData/Spray.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "442beae2f5b330351a17042ba9325a62",
+      "sha256": "2c5f3752a2b080488c02b98db5ec2453034aa102b42c9028abaa8b32701cbaeb"
+    },
+    "TriggerLibs/GameData/SprayPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "eb1538066aeabf1ae159e6816c2c9cfd",
+      "sha256": "151d9ba1a4f59753453facdfc6cf34d9283e6ea71d8e146081a2745f8abb96c2"
+    },
+    "TriggerLibs/GameData/StimPack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "b5b5abd738dd7d9c656247edee2a53fe",
+      "sha256": "13b4b0bdc30b686aa1c620366cd901e8bf51382b1da01fe582753c3cb0b5b51b"
+    },
+    "TriggerLibs/GameData/TacCooldown.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "79e776d867a80562991ca06c12b5845f",
+      "sha256": "b7145bcbba749565d68418434d5e65f0ef812b2594d20c9670e96fc19acd586f"
+    },
+    "TriggerLibs/GameData/Tactical.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "f0c063e64ac99690abaf2a10929cfdd4",
+      "sha256": "d4d8c59e4c11dc55f7b4321cff062551b9e6674168197c6e2011170b5bbb7539"
+    },
+    "TriggerLibs/GameData/Talent.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "d20e76ec221c0e05cb7f519ef1c0865c",
+      "sha256": "229482eb7077efde86f53bdf8ad1bfe659adb316f115e99238c3bc628c12cfec"
+    },
+    "TriggerLibs/GameData/TalentProfile.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3aa0de973c346f528dba63b972d3e863",
+      "sha256": "0041fe497c9a7b9f5c0c1964469d1186e1861c6ad1aab30eb6b24adb07dacc9c"
+    },
+    "TriggerLibs/GameData/TargetFind.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3f0e7b2f1fa33dd294788b2357da3b20",
+      "sha256": "9acd576fa4db108802ac69b13773a6d4cc158d83cd3ae10730ad27e8537f8cff"
+    },
+    "TriggerLibs/GameData/TargetSort.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c972e861768648dc200e780436525329",
+      "sha256": "1ff80df51be57a1ef59e718fe6b094674ad26d27ae1ceb3aa1eac99b28996732"
+    },
+    "TriggerLibs/GameData/Terrain.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "f6a6c0f3165623ce64120a2b82f8c193",
+      "sha256": "a1cb31386c5a93b25fd89055b096c2925821693a03b7855756790a03dd6b61c2"
+    },
+    "TriggerLibs/GameData/TerrainObject.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "43d4886b2a8a9c196d01f13a4f1b5ced",
+      "sha256": "a86981a7793292a85e4b4a6fb313c0632c360ea5b5478883a6187e7f3aa81220"
+    },
+    "TriggerLibs/GameData/TerrainTex.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "1c4466fe92d63804c25922e38e3ac1d0",
+      "sha256": "cdcb716fffabf404e5200c45d999988ddbe5d171219ef98117bc8438812c17c1"
+    },
+    "TriggerLibs/GameData/Texture.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c144d53e2cc4841787a828383f9061e7",
+      "sha256": "72cfc5c95cc385e5a4639d4a7d2229506d403f4f0de01bce7f64c732c1bb943c"
+    },
+    "TriggerLibs/GameData/TextureSheet.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "0a7c3e6a8f4c10b29e69a58eaf295701",
+      "sha256": "8786b111abdbf2c807414330b0e6cabf2ec58dfe38aa289355868dab22945ebf"
+    },
+    "TriggerLibs/GameData/Tile.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "9632259328ba8db6622e476bf813b75d",
+      "sha256": "ce3b5caf81d0f9ef6060089b8aa6ba158cfd60256d97e6f6b79ee5509df6ee83"
+    },
+    "TriggerLibs/GameData/Trophy.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "8c8f25b72c8bbe76e592e48b24214c50",
+      "sha256": "e2469fdcc51ff47a0095ce7ac107e26c86909fa2340e0cb69bbc145d8b85080a"
+    },
+    "TriggerLibs/GameData/Turret.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "3b32b86fdbb650004b2f33198a391ad4",
+      "sha256": "a358f75edf32f90effc98da9c2b2e2e2245e92946e077d3db65f49d44487a54e"
+    },
+    "TriggerLibs/GameData/Unit.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "4099b78cd399032be3ea163bffafc4da",
+      "sha256": "6a0aa69116ffc14eaf0b388fcd4e10b22aef0cb0a1f97b460e7df08979f1972d"
+    },
+    "TriggerLibs/GameData/Upgrade.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "52d53a94fea9a750acce6cc67dd83cc6",
+      "sha256": "6c3ad6ce89a1976dadb76bb863ab2c0d1f662a5c6eeb535076354b945e7a5b25"
+    },
+    "TriggerLibs/GameData/User.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "2076786e251f64d945c5f0f2a9d8835c",
+      "sha256": "2aa8985e956fb3720a7f47cb652fb5525f3117fdca6d276e14745e2fe300f000"
+    },
+    "TriggerLibs/GameData/Validator.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "5ef4ec251bab926ee94e8549ee987ca5",
+      "sha256": "46a37b0a47c534f40d6fe56b97ffecad3d8d0d680c3391cd5f7984bc115edc75"
+    },
+    "TriggerLibs/GameData/VoiceOver.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "0ce3462789e0f9b47ce352b5e7119064",
+      "sha256": "c3b51178fd07bad143de9b5bb84997e55ba75071c723be338ee9a5f8be5ac9ff"
+    },
+    "TriggerLibs/GameData/VoicePack.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "133721b2e9a7de9dac02f18848a5aacf",
+      "sha256": "10feef4eab0012649a5755dd931fbef02691154fa118ae4418ac4b83a2d6b3d3"
+    },
+    "TriggerLibs/GameData/WarChest.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "f95d46bb504d769217a519a30c3cc79f",
+      "sha256": "77054afcd56cf0384b3b28cad74e6a65479b55b4f6a67567f3516a8e17564874"
+    },
+    "TriggerLibs/GameData/WarChestSeason.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c294c6dbd81f315933e86f88254b1f20",
+      "sha256": "a9eb2c653d88cbffb3f677b76cfdc1f3e5373e58914efb6552c7d4a454294817"
+    },
+    "TriggerLibs/GameData/Water.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "53e024edf402bc84efadef2e4dce05fe",
+      "sha256": "19a3fa9f81fcdf28d2bd6d471e00e36d7389756ce11e16bf5c367d7f3f59ddff"
+    },
+    "TriggerLibs/GameData/Weapon.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "c07d25912fe2f10c59f5f6d184c0fa5c",
+      "sha256": "3b46010e12cec6abcb7b766806ae20106b5921f98ed9fa3f23acee296313668b"
+    },
+    "TriggerLibs/LibertyLib.galaxy": {
+      "package": "mods/liberty.sc2mod/base.sc2data",
+      "content_key": "c305a8e8f31b6c801da8b3f296f820ad",
+      "sha256": "80c10a4d1f59391023761f5092a8c633ec0758d057ab1259ffe9d9ed1cd3a811"
+    },
+    "TriggerLibs/LibertyLib_h.galaxy": {
+      "package": "mods/liberty.sc2mod/base.sc2data",
+      "content_key": "1674ffbdc685ac044c7b258bc025c17b",
+      "sha256": "b5295b780286d8870e5983e074acefb25ce10f31c3628258ceb89d84c779a092"
+    },
+    "TriggerLibs/NativeLib.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "4898231d1880d44b9f2e9e6f2b1396ef",
+      "sha256": "13f59d2533c15245778abc92a074e98a811b3e248c7089f4cb4fd76567685fcc"
+    },
+    "TriggerLibs/NativeLib_h.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "7af6fd3fa4b758e85783c1fdc95def7e",
+      "sha256": "dbd16338fd069ba28ade5adaaa6a720bbee9c9b667f7898261f1271d96ae5d9e"
+    },
+    "TriggerLibs/natives.galaxy": {
+      "package": "mods/core.sc2mod/base.sc2data",
+      "content_key": "6c88027717f5b57b14088e1c0f11008f",
+      "sha256": "4309b3852a4dccab5c1bae9418089753564daaff59e7ef275204590482eac9d6"
+    },
+    "TriggerLibs/SwarmLib.galaxy": {
+      "package": "mods/swarm.sc2mod/base.sc2data",
+      "content_key": "a92e2d11565088fd2708529f337577b7",
+      "sha256": "445b96712b53bb5bfac52b090a0007facdaf27c0a33da7e745bc14a012ce8c30"
+    },
+    "TriggerLibs/SwarmLib_h.galaxy": {
+      "package": "mods/swarm.sc2mod/base.sc2data",
+      "content_key": "b50ca4f55e7a732e0197f4895fd92df3",
+      "sha256": "71e3b4245ef92ec52ca29bc1fc0a8a176443c14e13db4f0bd398b83e8e116a08"
+    },
+    "TriggerLibs/VoidCampaignLib.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "3ba1666c960e99d351a35f0c035eee6f",
+      "sha256": "d7f9fd7fcafd518366df9e1cd642731adee5bc691043a250b87197b8f0ed046e"
+    },
+    "TriggerLibs/VoidCampaignLib_h.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "1a67a1a95de244a512ae9616950dd713",
+      "sha256": "1e8da9de14a329844df5cba71f042b85c1ab7f63ea7954864492715622ff1386"
+    },
+    "TriggerLibs/VoidCampaignMissionLib.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "e3616d55760011c80a5239b6caa13eb2",
+      "sha256": "4aacd304ce2111b57c9801b1a261aa6ebca5fbf6ebaeb1a7cf75e1aa600b9583"
+    },
+    "TriggerLibs/VoidCampaignMissionLib_h.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "4a33f6eb368cd24191e402afbe288639",
+      "sha256": "b87cbb2b392941db362f0b8a11f8ccee4f8d9a671ed95c02f6c36c3ca0efbf44"
+    },
+    "TriggerLibs/VoidCampaignStoryLib.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "aa4fc522295b4ab0db0dc218d3aa30cd",
+      "sha256": "487d7ef7faaf7bab14ef277c8090c6b94941462af082a5aa8587309362143eb8"
+    },
+    "TriggerLibs/VoidCampaignStoryLib_h.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "36c5a45913170293b1f8949af65914d5",
+      "sha256": "97268f2e596bc5b93939a1e73248270d5929e07341460f6f52b47fd1cb6078c8"
+    },
+    "TriggerLibs/VoidCampaignUILib.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "a23548ff185c814d06bafb5235bf9f92",
+      "sha256": "9f95a8e3db2fa882d1e7f0eda20352093bdd2dab8b3a776c208780fd727f3139"
+    },
+    "TriggerLibs/VoidCampaignUILib_h.galaxy": {
+      "package": "campaigns/voidstory.sc2campaign/base.sc2data",
+      "content_key": "a18fe1f066e4c978514eb0710ce84a71",
+      "sha256": "b573911c2aecab7fbebdf1a391eb33a04180aff7910bcdcb2a8ada495c38bbee"
+    },
+    "TriggerLibs/VoidLib.galaxy": {
+      "package": "mods/void.sc2mod/base.sc2data",
+      "content_key": "f756ee301408c8f8548fd4355f3b4998",
+      "sha256": "e11619ed9c47a8a5bbd936c2276277bcbfbfdad361a73162a73b59e793230b97"
+    },
+    "TriggerLibs/VoidLib_h.galaxy": {
+      "package": "mods/void.sc2mod/base.sc2data",
+      "content_key": "bc94d94983947db6e390c6be4a986547",
+      "sha256": "254a71105346424f0efe348546356762194a19f5fbde5ffaf15580cd81148156"
+    }
+  }
+}

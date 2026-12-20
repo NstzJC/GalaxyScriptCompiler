@@ -1,0 +1,1888 @@
+{
+  "editor_sha256": "ed6e2636af6dc4cd2dd67c1ed6f6f3d14188628749e1498693cb9f09098eee17",
+  "table_va": "0x144c70f40",
+  "record_size": 40,
+  "registered_row_count": 21,
+  "standard_dependencies": {
+    "mods/liberty.sc2mod": [],
+    "mods/libertymulti.sc2mod": [
+      "Mods/Liberty.SC2Mod"
+    ],
+    "campaigns/liberty.sc2campaign": [
+      "Mods/Liberty.SC2Mod"
+    ],
+    "campaigns/libertystory.sc2campaign": [
+      "Campaigns/Liberty.SC2Campaign"
+    ],
+    "mods/swarm.sc2mod": [
+      "Mods/Liberty.SC2Mod"
+    ],
+    "mods/swarmmulti.sc2mod": [
+      "Mods/Swarm.SC2Mod"
+    ],
+    "campaigns/swarm.sc2campaign": [
+      "Campaigns/Liberty.SC2Campaign",
+      "Mods/Swarm.SC2Mod"
+    ],
+    "campaigns/swarmstory.sc2campaign": [
+      "Campaigns/Swarm.SC2Campaign"
+    ],
+    "campaigns/swarmdev.sc2campaign": [
+      "Campaigns/SwarmStory.SC2Campaign"
+    ],
+    "mods/void.sc2mod": [
+      "Mods/Swarm.SC2Mod"
+    ],
+    "mods/voidmulti.sc2mod": [
+      "Mods/Void.SC2Mod"
+    ],
+    "campaigns/void.sc2campaign": [
+      "Campaigns/Swarm.SC2Campaign",
+      "Mods/Void.SC2Mod"
+    ],
+    "campaigns/voidstory.sc2campaign": [
+      "Campaigns/Void.SC2Campaign"
+    ],
+    "mods/war3.sc2mod": [],
+    "mods/novastoryassets.sc2mod": [
+      "Campaigns/Void.SC2Campaign"
+    ],
+    "mods/glue.sc2mod": [],
+    "mods/balancemulti.sc2mod": [
+      "Mods/Void.SC2Mod"
+    ],
+    "mods/starcoop/starcoop.sc2mod": [
+      "Campaigns/Void.SC2Campaign"
+    ],
+    "mods/warcoop/warclassic.sc2mod": [
+      "Mods/Liberty.SC2Mod",
+      "Mods/War3.SC2Mod"
+    ],
+    "mods/warcoop/warclassicsystem.sc2mod": [
+      "Mods/WarCoop/WarClassic.SC2Mod"
+    ],
+    "mods/warcoop/warcoopdata.sc2mod": [
+      "Mods/WarCoop/WarClassicSystem.SC2Mod"
+    ]
+  },
+  "document_info": {
+    "campaigns/swarmstoryutil.sc2mod": {
+      "dependencies": [
+        "bnet:Swarm Story (Campaign)/0.0/999,file:Campaigns/SwarmStory.SC2Campaign"
+      ],
+      "content_key": "a1b351f635e28eef959dc9a2138f34cf"
+    },
+    "mods/alliedcommanders.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "3b97f14d2f2afaeed06d45a82b3f31b8"
+    },
+    "mods/missionpacks/campaigncommon.sc2mod": {
+      "dependencies": [
+        "bnet:Void (Campaign)/0.0/999,file:Campaigns/Void.SC2Campaign"
+      ],
+      "content_key": "9a6d9cc72531f006fa16d2de787b01d6"
+    },
+    "mods/missionpacks/novacampaign.sc2mod": {
+      "dependencies": [
+        "bnet:Campaign Common Triggers/0.0/1494,file:Mods\\missionpacks/campaigncommon.sc2mod",
+        "bnet:Nova Covert Ops (Art Mod)/0.0/999,file:Mods/NovaStoryAssets.SC2Mod"
+      ],
+      "content_key": "eca89ff7ee34f68fa5099999c7dd4e4d"
+    },
+    "mods/mutators/mutatoraggressivedeployment.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8b365cf3860e94d5ede6c936bc28bbb5"
+    },
+    "mods/mutators/mutatoralienincubation.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "22263ced65d789eb9336b7078ba9ba08"
+    },
+    "mods/mutators/mutatoravenger.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "e95ffcd9eb8103ce364b904e33d532bd"
+    },
+    "mods/mutators/mutatorbarrier.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "e28502cbe36d690e25a1200f059588d8"
+    },
+    "mods/mutators/mutatorblackdeath.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "357c7f9a959a3c6b2438111539639ee9"
+    },
+    "mods/mutators/mutatorblizzard.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "93f952ed2693e9d42403529862cfd252"
+    },
+    "mods/mutators/mutatorboombots.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "709ab4d8ebc46447d4a5be463ece6545"
+    },
+    "mods/mutators/mutatorcomboaggressiverecruitment.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboanddropsandrifts.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboassemblyofvengeance.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboastigmatism.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboattritionwarfare.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombobadweather.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombobannableoffense.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombobarriertoentry.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombobattlehardened.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombobeggarscan'tbechoosers.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombobinarychoice.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboblastfromthepast.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9d8d7f24b919f955e38bccedc4d82e97"
+    },
+    "mods/mutators/mutatorcomboblastingoffagain.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboblindtribute.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombobonusrifts.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombobubblepop.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboburningevacuation.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboburningtide.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9d8d7f24b919f955e38bccedc4d82e97"
+    },
+    "mods/mutators/mutatorcombocallitacomeback.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombocallofthevoid.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombocatchthetrain.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombocertaindemise.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8ac63f4ab748e812c3340fc7d8f16905"
+    },
+    "mods/mutators/mutatorcombochainexplosions.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombochaosstudios.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcombocharnelhouse.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "966b69fefce627c80e4bdef94d44a3dc"
+    },
+    "mods/mutators/mutatorcombochillingadaptation.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombochoiceschoices.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombochristmas.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcombocoldisthevoid.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "abdf364861bdc823ed08ee5a33a4b85f"
+    },
+    "mods/mutators/mutatorcombocontestwinner.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombocoordinateddefense.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombocountdowntodestruction.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "061ff5a0bccd9582ff5c815c573ede4c"
+    },
+    "mods/mutators/mutatorcombocremation.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "966b69fefce627c80e4bdef94d44a3dc"
+    },
+    "mods/mutators/mutatorcombodancedanceevolution.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombodarkritual.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9d8d7f24b919f955e38bccedc4d82e97"
+    },
+    "mods/mutators/mutatorcombodeadbydawn.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9b2ea92015085aa5b1df8a983b6c678f"
+    },
+    "mods/mutators/mutatorcombodeadgame.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9d8d7f24b919f955e38bccedc4d82e97"
+    },
+    "mods/mutators/mutatorcombodeadheat.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcombodeadlyharvest.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombodeathandtaxes.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombodeathfrombelow.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "966b69fefce627c80e4bdef94d44a3dc"
+    },
+    "mods/mutators/mutatorcombodeathisfleeting.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombodecadeofdecadence.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombodeliveryguaranteed.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcombodescentofthemasses.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombodietogether.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombodistantthreat.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombododgethis.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombodoomsdayreport.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombodoubletrouble.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboencroachingmadness.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboendlessinfection.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboendlesssparkles.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboenhanceddefenses.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboenterthenexus.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboenvironmentaldestruction.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcomboequivalentexchange.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboexperimentalartillery.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboexplosivehunt.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombofalsedichotomy.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "abdf364861bdc823ed08ee5a33a4b85f"
+    },
+    "mods/mutators/mutatorcombofearandlava.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcombofieldsofdeath.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcombofireinthehole.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombofirewall.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombofirststrike.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8ac63f4ab748e812c3340fc7d8f16905"
+    },
+    "mods/mutators/mutatorcomboflipmybase.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboflippingout.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8ac63f4ab748e812c3340fc7d8f16905"
+    },
+    "mods/mutators/mutatorcombofools.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcombofrostbite.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9b2ea92015085aa5b1df8a983b6c678f"
+    },
+    "mods/mutators/mutatorcombofutileresistance.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "061ff5a0bccd9582ff5c815c573ede4c"
+    },
+    "mods/mutators/mutatorcombogetoutmore.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a31abb4bccacb4631694b17be71cf693"
+    },
+    "mods/mutators/mutatorcombogettingalong.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombograveyardshift.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombogrowingthreat.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcombohalloween.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombohardtarget.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88738a280874e0380020beadce7be259"
+    },
+    "mods/mutators/mutatorcombohardwaremalfunction.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombohelltrain.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombohellomyoldfriend.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombohostileterritory.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombohotarethenukes.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombohotncold.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombointhenameoflove.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboinfectiondetected.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboinnerpower.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboinstantkarma.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8ac63f4ab748e812c3340fc7d8f16905"
+    },
+    "mods/mutators/mutatorcombokillbotwars.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcomboknockknock.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombolockedandloaded.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombolunarnewyear.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "061ff5a0bccd9582ff5c815c573ede4c"
+    },
+    "mods/mutators/mutatorcombomagneticpull.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88738a280874e0380020beadce7be259"
+    },
+    "mods/mutators/mutatorcombomassmanufacturing.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombomastersofmidnight.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombomediablackout.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombomedievaltimes.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombomemorableboss.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombomomoneymoproblems.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcombomothstotheflame.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombomovingfees.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombomultitaskingtrainer.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombomybots!.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombonegativereinforcement.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboneversaydie.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombonightdrive.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a31abb4bccacb4631694b17be71cf693"
+    },
+    "mods/mutators/mutatorcombonuclearfamily.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombooccupationalhazard.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcomboofminesandminers.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboofonemind.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombooneforall.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboonslaught.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombooperationcooperation.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboopportunitiesunleashed.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombooutoforder.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcombooverclocked.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombooverwhelmingpower.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07a0a2cb8bb47917be835ce2f6a460c8"
+    },
+    "mods/mutators/mutatorcombopaintrain.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "abdf364861bdc823ed08ee5a33a4b85f"
+    },
+    "mods/mutators/mutatorcomboperfectstorm.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8ac63f4ab748e812c3340fc7d8f16905"
+    },
+    "mods/mutators/mutatorcomboportalpower.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88738a280874e0380020beadce7be259"
+    },
+    "mods/mutators/mutatorcombopriceofprogress.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombopure vengeance.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboquickkillers.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a31abb4bccacb4631694b17be71cf693"
+    },
+    "mods/mutators/mutatorcomboradiationzone.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomborailroadswitch.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboresilientrifts.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomborestinpeace.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboretribution.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomborisefromashes.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboroboticrevival.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomborubberandglue.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombosafetyviolation.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboscaryscavengers.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboseasonofgiving.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombosecretstorm.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombosharedpain.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboshieldsup.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcomboshiningbright.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboshirchaos.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8ac63f4ab748e812c3340fc7d8f16905"
+    },
+    "mods/mutators/mutatorcomboshuttlesurprise.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcombosickmicro.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcombosilentkiller.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboslowandsteady.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcombospearofyourdoom.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "061ff5a0bccd9582ff5c815c573ede4c"
+    },
+    "mods/mutators/mutatorcombospecterofdeath.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombosurvivalofthefittest.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88738a280874e0380020beadce7be259"
+    },
+    "mods/mutators/mutatorcombotaxday.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombotempleofrebirth.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombotempleofpain.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9d8d7f24b919f955e38bccedc4d82e97"
+    },
+    "mods/mutators/mutatorcombotempleofterror.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcomboterrazineoverload.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcomboterrorsinthemist.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f3a55869a9ae1138b8b714e9efdeeb5b"
+    },
+    "mods/mutators/mutatorcombothanksgiving.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "abdf364861bdc823ed08ee5a33a4b85f"
+    },
+    "mods/mutators/mutatorcombotheascended.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombotheleagueofvermillains.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombothelongestnight.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombothequickandtheundead.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombothinkfast.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombothunderdome.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombotimelock.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "061ff5a0bccd9582ff5c815c573ede4c"
+    },
+    "mods/mutators/mutatorcombotogetherforever.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombotrainofpain.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombotrainofthedead.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "abdf364861bdc823ed08ee5a33a4b85f"
+    },
+    "mods/mutators/mutatorcombotrifecta.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcomboultimateprice.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "061ff5a0bccd9582ff5c815c573ede4c"
+    },
+    "mods/mutators/mutatorcomboundermined.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombounseenthreat.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "966b69fefce627c80e4bdef94d44a3dc"
+    },
+    "mods/mutators/mutatorcombounstableenvironment.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcomboupandatom.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88738a280874e0380020beadce7be259"
+    },
+    "mods/mutators/mutatorcombourbanwarfare.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombowarishell.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88738a280874e0380020beadce7be259"
+    },
+    "mods/mutators/mutatorcombowarpzone.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombowatchtheskies.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcombowelltrained.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6111e15c794b5c22523be00d2e104559"
+    },
+    "mods/mutators/mutatorcombowhatgoesaround.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcombowhatwedointheshadows.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "26eaf4702d706342069eb86093faa465"
+    },
+    "mods/mutators/mutatorcombowhiteout.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a85f55a1a4d40493910faa1eddcfab1d"
+    },
+    "mods/mutators/mutatorcombowornoutwelcome.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "9d8d7f24b919f955e38bccedc4d82e97"
+    },
+    "mods/mutators/mutatorconcussiveattacks.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "c3becc09a3ea2ef5622c06203716143b"
+    },
+    "mods/mutators/mutatorcustom.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "938cbee60ae1546648735554fca23c0a"
+    },
+    "mods/mutators/mutatorcyclerandomly.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "c69160c5b9b2e3e15ca0180688c411c8"
+    },
+    "mods/mutators/mutatordarkness.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "aae424d984a5c63e919e053e99b2a6d9"
+    },
+    "mods/mutators/mutatordiffusion.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "efdeba031192767508b32d25c2d7f568"
+    },
+    "mods/mutators/mutatordoubleedged.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "4974ec0467b2efe534955b70036f60c9"
+    },
+    "mods/mutators/mutatoreconomiccrisis.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "5cee052aa69b328721521830aab3f16e"
+    },
+    "mods/mutators/mutatoreminentdomain.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "cad92cd751cc9b1dc449d3f7636fb5de"
+    },
+    "mods/mutators/mutatorentomb.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "fa6b83f6f3537c5bafa75ebdd14fd4fb"
+    },
+    "mods/mutators/mutatorevolution.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "19c14c52bce748b007c97a1054b8b165"
+    },
+    "mods/mutators/mutatorfear.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "c64f5822ef7652bb8d853ecdb3464dbf"
+    },
+    "mods/mutators/mutatorfirefight.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f908c6c9cab69fd7a6383ead47d3a425"
+    },
+    "mods/mutators/mutatorfireworks.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "47e03cc69561ef7940760866dccf5118"
+    },
+    "mods/mutators/mutatorfoodhunt.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "451f64b533c5e9381a23f69a1699cee2"
+    },
+    "mods/mutators/mutatorgiftexchange.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "41c050f55d79c8333e7aa8d94caf884b"
+    },
+    "mods/mutators/mutatorhardenedwill.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "926cdef18b3bf1eba8e201b9d39f10a9"
+    },
+    "mods/mutators/mutatorheroesfromthestorm.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "0e9569cbc478f8c748aeaf0766da5bbf"
+    },
+    "mods/mutators/mutatorinspiration.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "514ddd6cd0fd6c90bb6d8b51cc69ed47"
+    },
+    "mods/mutators/mutatorjustdie.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a3afe49bdc53fdc58d3c3fadc51f7675"
+    },
+    "mods/mutators/mutatorkillbots.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "40e77c446b6b2994145b04335d175e72"
+    },
+    "mods/mutators/mutatorlaserdrill.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "e1655ecd4f990b1650f0d25640fdab75"
+    },
+    "mods/mutators/mutatorlavaburst.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "20c1ba80dd9a80087062f9c16e7503b5"
+    },
+    "mods/mutators/mutatorlifeleech.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f224aa3e80517848e72db83bf0b8b435"
+    },
+    "mods/mutators/mutatorlongrange.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "ec2d3185fd2fc0677fda32842012971d"
+    },
+    "mods/mutators/mutatormagnificent.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "df621923ce211e0c691b53497b49aca9"
+    },
+    "mods/mutators/mutatormicrotransactions.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "0c8826984a4defd09c25b66025d31272"
+    },
+    "mods/mutators/mutatormissilemadness.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "e5ad8e3b1ed077096789e2f979cd7b98"
+    },
+    "mods/mutators/mutatormomentofsilence.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "fb806d71ec739325f908556c6a22bc22"
+    },
+    "mods/mutators/mutatormutuallyassureddestruction.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "8116d9e94270ab87d86f04cc6baf14a5"
+    },
+    "mods/mutators/mutatornaughtyornice.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "5ff0f8419518ff1343a787a1555b053f"
+    },
+    "mods/mutators/mutatornukes.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "13096ec908b2bb55f18332b6915375e6"
+    },
+    "mods/mutators/mutatororbitalstrike.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "3c76efdd657f3b326d64956b4ebe456e"
+    },
+    "mods/mutators/mutatoroutbreak.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "6801656662b3a9681b04c58fc5b9204c"
+    },
+    "mods/mutators/mutatorphotonoverload.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "88115ca927eb59b35dab1f7e31ac92bf"
+    },
+    "mods/mutators/mutatorpolarity.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "c8939f1a12c1d99cdb24f0b7514ee464"
+    },
+    "mods/mutators/mutatorpropagators.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a467b4264ecee1d7fc7ee40a9bcefabc"
+    },
+    "mods/mutators/mutatorpsionicawakening.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "e5a42c575db62a24f453635fce51aa90"
+    },
+    "mods/mutators/mutatorpullofthevoid.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f282aa9ceb89b1be46593de2304b2bab"
+    },
+    "mods/mutators/mutatorpurifierbeam.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "50dc2e64b1ce6975e8c74f3c69232110"
+    },
+    "mods/mutators/mutatorredenvelopes.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "79ab334d03698965256a7df81560a4b7"
+    },
+    "mods/mutators/mutatorselfdestruction.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "1574118e70a6b31c98cc389b414a0b18"
+    },
+    "mods/mutators/mutatorsharedsupply.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "a5e2390f75029f017b82f482ee0e2f06"
+    },
+    "mods/mutators/mutatorshortsighted.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "07daccf77a8d946ed5576d25b9275c72"
+    },
+    "mods/mutators/mutatorsidestep.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "129dcf81b1f9be9dba3317b0f4ca6105"
+    },
+    "mods/mutators/mutatorspeedfreaks.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "289663850d3d3eb18ac2b022b817144d"
+    },
+    "mods/mutators/mutatortemporalfield.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "37cc31125307ec1e283f133e95646073"
+    },
+    "mods/mutators/mutatortimewarp.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "c597ce7e54801e33d56824fb3f700573"
+    },
+    "mods/mutators/mutatortornadoes.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "27132896eea259f16fc15573ddeac16f"
+    },
+    "mods/mutators/mutatortotaleclipse.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "0eaa50e637e9452012a1dbc5706cf66c"
+    },
+    "mods/mutators/mutatortrickortreat.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "f96695d08a3e591d2e097bfd8832c878"
+    },
+    "mods/mutators/mutatorvertigo.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "b02d11193a9be6ebebffe6a59f9e595c"
+    },
+    "mods/mutators/mutatorvoidreanimators.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "7daf60dc3f71acb552a7dc3db829a226"
+    },
+    "mods/mutators/mutatorvoidrifts.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "05cd8147fc43e96a3ef1206c086f82f5"
+    },
+    "mods/mutators/mutatorwalkinginfested.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "0a1e059161f4c9230ba5be87a1fb2e1f"
+    },
+    "mods/mutators/mutatorwemoveunseen.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "32ff7a3fd633412f5d8334d41b0fc986"
+    },
+    "mods/mutators/mutatorwidowmaker.sc2mod": {
+      "dependencies": [
+        "bnet:Allied Commanders/0.0/1246,file:Mods\\AlliedCommanders.SC2Mod"
+      ],
+      "content_key": "afd9be52fba04a6eb4f9f486b03a639a"
+    },
+    "mods/starcoop/commanders/arcturusmengsk.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "e43c818326cd7c6ce47772e6e7746f4e"
+    },
+    "mods/starcoop/commanders/egonstetmann.sc2mod": {
+      "dependencies": [
+        "bnet:Co-op Mission/0.0/999,file:Mods/StarCoop/StarCoop.SC2Mod"
+      ],
+      "content_key": "67147a4d8e89060e8f8da40afcf23f6f"
+    },
+    "mods/voidprologue.sc2mod": {
+      "dependencies": [
+        "bnet:Swarm (Campaign)/0.0/999,file:Campaigns/Swarm.SC2Campaign"
+      ],
+      "content_key": "a797c621435ecca014be5a63a8637a14"
+    },
+    "mods/war3data.sc2mod": {
+      "dependencies": [
+        "bnet:Liberty (Mod)/0.0/999,file:Mods/Liberty.SC2Mod",
+        "bnet:Warcraft III (Art Mod)/0.0/999,file:Mods/War3.SC2Mod"
+      ],
+      "content_key": "30b35bf4863d7f201f43b61f20ab8b03"
+    },
+    "mods/warcoop/legends/gromhellscream.sc2mod": {
+      "dependencies": [
+        "bnet:Warcraft Coop (Data Mod)/0.0/999,file:Mods/WarCoop/WarCoopData.SC2Mod"
+      ],
+      "content_key": "ba1e9fdca3d30d348eda7f2f3f839f60"
+    },
+    "mods/warcoop/legends/jainaproudmoore.sc2mod": {
+      "dependencies": [
+        "bnet:Warcraft Coop (Data Mod)/0.0/999,file:Mods/WarCoop/WarCoopData.SC2Mod"
+      ],
+      "content_key": "ba1e9fdca3d30d348eda7f2f3f839f60"
+    },
+    "mods/warcoop/legends/malfurionstormrage.sc2mod": {
+      "dependencies": [
+        "bnet:Warcraft Coop (Data Mod)/0.0/999,file:Mods/WarCoop/WarCoopData.SC2Mod"
+      ],
+      "content_key": "ba1e9fdca3d30d348eda7f2f3f839f60"
+    },
+    "mods/warcoop/progression/equipments.sc2mod": {
+      "dependencies": [
+        "bnet:Warcraft Coop (Data Mod)/0.0/999,file:Mods/WarCoop/WarCoopData.SC2Mod"
+      ],
+      "content_key": "91ca6701327e61d13a833fc77f74e9bc"
+    },
+    "mods/warcoop/warcoopcore.sc2mod": {
+      "dependencies": [],
+      "content_key": "e2e6c401904b4d50677b0d773371631c"
+    },
+    "mods/warcoop/warcore.sc2mod": {
+      "dependencies": [],
+      "content_key": "e2e6c401904b4d50677b0d773371631c"
+    },
+    "mods/warcoop/warmeleeai.sc2mod": {
+      "dependencies": [
+        "bnet:Warcraft Classic System/0.0/999,file:Mods\\WarCoop\\WarClassicSystem.SC2Mod"
+      ],
+      "content_key": "cb0e60ee6852d740b5b4a1e2d179c20c"
+    },
+    "mods/challenges.sc2mod": {
+      "dependencies": [
+        "bnet:Liberty (Mod)/0.0/999,file:Mods/Liberty.SC2Mod"
+      ],
+      "content_key": "0ad52fbdd59c06440a25f5c0ff102ea7"
+    },
+    "mods/frontiers.sc2mod": {
+      "dependencies": [
+        "bnet:Void (Campaign)/0.0/999,file:Campaigns/Void.SC2Campaign"
+      ],
+      "content_key": "9a6d9cc72531f006fa16d2de787b01d6"
+    }
+  },
+  "installed_packages": [
+    "campaigns/liberty.sc2campaign",
+    "campaigns/libertystory.sc2campaign",
+    "campaigns/swarm.sc2campaign",
+    "campaigns/swarmstory.sc2campaign",
+    "campaigns/swarmstoryutil.sc2mod",
+    "campaigns/void.sc2campaign",
+    "campaigns/voidstory.sc2campaign",
+    "mods/alliedcommanders.sc2mod",
+    "mods/balancemulti.sc2mod",
+    "mods/balancemultilanmethodcleanedup.sc2mod",
+    "mods/balancemultislowwarpprism.sc2mod",
+    "mods/challenges.sc2mod",
+    "mods/core.sc2mod",
+    "mods/frontiers.sc2mod",
+    "mods/glue.sc2mod",
+    "mods/liberty.sc2mod",
+    "mods/libertymulti.sc2mod",
+    "mods/missionpacks/campaigncommon.sc2mod",
+    "mods/missionpacks/novacampaign.sc2mod",
+    "mods/mutators/mutatoraggressivedeployment.sc2mod",
+    "mods/mutators/mutatoralienincubation.sc2mod",
+    "mods/mutators/mutatoravenger.sc2mod",
+    "mods/mutators/mutatorbarrier.sc2mod",
+    "mods/mutators/mutatorblackdeath.sc2mod",
+    "mods/mutators/mutatorblizzard.sc2mod",
+    "mods/mutators/mutatorboombots.sc2mod",
+    "mods/mutators/mutatorcomboaggressiverecruitment.sc2mod",
+    "mods/mutators/mutatorcomboanddropsandrifts.sc2mod",
+    "mods/mutators/mutatorcomboassemblyofvengeance.sc2mod",
+    "mods/mutators/mutatorcomboastigmatism.sc2mod",
+    "mods/mutators/mutatorcomboattritionwarfare.sc2mod",
+    "mods/mutators/mutatorcombobadweather.sc2mod",
+    "mods/mutators/mutatorcombobannableoffense.sc2mod",
+    "mods/mutators/mutatorcombobarriertoentry.sc2mod",
+    "mods/mutators/mutatorcombobattlehardened.sc2mod",
+    "mods/mutators/mutatorcombobeggarscan'tbechoosers.sc2mod",
+    "mods/mutators/mutatorcombobinarychoice.sc2mod",
+    "mods/mutators/mutatorcomboblastfromthepast.sc2mod",
+    "mods/mutators/mutatorcomboblastingoffagain.sc2mod",
+    "mods/mutators/mutatorcomboblindtribute.sc2mod",
+    "mods/mutators/mutatorcombobonusrifts.sc2mod",
+    "mods/mutators/mutatorcombobubblepop.sc2mod",
+    "mods/mutators/mutatorcomboburningevacuation.sc2mod",
+    "mods/mutators/mutatorcomboburningtide.sc2mod",
+    "mods/mutators/mutatorcombocallitacomeback.sc2mod",
+    "mods/mutators/mutatorcombocallofthevoid.sc2mod",
+    "mods/mutators/mutatorcombocatchthetrain.sc2mod",
+    "mods/mutators/mutatorcombocertaindemise.sc2mod",
+    "mods/mutators/mutatorcombochainexplosions.sc2mod",
+    "mods/mutators/mutatorcombochaosstudios.sc2mod",
+    "mods/mutators/mutatorcombocharnelhouse.sc2mod",
+    "mods/mutators/mutatorcombochillingadaptation.sc2mod",
+    "mods/mutators/mutatorcombochoiceschoices.sc2mod",
+    "mods/mutators/mutatorcombochristmas.sc2mod",
+    "mods/mutators/mutatorcombocoldisthevoid.sc2mod",
+    "mods/mutators/mutatorcombocontestwinner.sc2mod",
+    "mods/mutators/mutatorcombocoordinateddefense.sc2mod",
+    "mods/mutators/mutatorcombocountdowntodestruction.sc2mod",
+    "mods/mutators/mutatorcombocremation.sc2mod",
+    "mods/mutators/mutatorcombodancedanceevolution.sc2mod",
+    "mods/mutators/mutatorcombodarkritual.sc2mod",
+    "mods/mutators/mutatorcombodeadbydawn.sc2mod",
+    "mods/mutators/mutatorcombodeadgame.sc2mod",
+    "mods/mutators/mutatorcombodeadheat.sc2mod",
+    "mods/mutators/mutatorcombodeadlyharvest.sc2mod",
+    "mods/mutators/mutatorcombodeathandtaxes.sc2mod",
+    "mods/mutators/mutatorcombodeathfrombelow.sc2mod",
+    "mods/mutators/mutatorcombodeathisfleeting.sc2mod",
+    "mods/mutators/mutatorcombodecadeofdecadence.sc2mod",
+    "mods/mutators/mutatorcombodeliveryguaranteed.sc2mod",
+    "mods/mutators/mutatorcombodescentofthemasses.sc2mod",
+    "mods/mutators/mutatorcombodietogether.sc2mod",
+    "mods/mutators/mutatorcombodistantthreat.sc2mod",
+    "mods/mutators/mutatorcombododgethis.sc2mod",
+    "mods/mutators/mutatorcombodoomsdayreport.sc2mod",
+    "mods/mutators/mutatorcombodoubletrouble.sc2mod",
+    "mods/mutators/mutatorcomboencroachingmadness.sc2mod",
+    "mods/mutators/mutatorcomboendlessinfection.sc2mod",
+    "mods/mutators/mutatorcomboendlesssparkles.sc2mod",
+    "mods/mutators/mutatorcomboenhanceddefenses.sc2mod",
+    "mods/mutators/mutatorcomboenterthenexus.sc2mod",
+    "mods/mutators/mutatorcomboenvironmentaldestruction.sc2mod",
+    "mods/mutators/mutatorcomboequivalentexchange.sc2mod",
+    "mods/mutators/mutatorcomboexperimentalartillery.sc2mod",
+    "mods/mutators/mutatorcomboexplosivehunt.sc2mod",
+    "mods/mutators/mutatorcombofalsedichotomy.sc2mod",
+    "mods/mutators/mutatorcombofearandlava.sc2mod",
+    "mods/mutators/mutatorcombofieldsofdeath.sc2mod",
+    "mods/mutators/mutatorcombofireinthehole.sc2mod",
+    "mods/mutators/mutatorcombofirewall.sc2mod",
+    "mods/mutators/mutatorcombofirststrike.sc2mod",
+    "mods/mutators/mutatorcomboflipmybase.sc2mod",
+    "mods/mutators/mutatorcomboflippingout.sc2mod",
+    "mods/mutators/mutatorcombofools.sc2mod",
+    "mods/mutators/mutatorcombofrostbite.sc2mod",
+    "mods/mutators/mutatorcombofutileresistance.sc2mod",
+    "mods/mutators/mutatorcombogetoutmore.sc2mod",
+    "mods/mutators/mutatorcombogettingalong.sc2mod",
+    "mods/mutators/mutatorcombograveyardshift.sc2mod",
+    "mods/mutators/mutatorcombogrowingthreat.sc2mod",
+    "mods/mutators/mutatorcombohalloween.sc2mod",
+    "mods/mutators/mutatorcombohardtarget.sc2mod",
+    "mods/mutators/mutatorcombohardwaremalfunction.sc2mod",
+    "mods/mutators/mutatorcombohellomyoldfriend.sc2mod",
+    "mods/mutators/mutatorcombohelltrain.sc2mod",
+    "mods/mutators/mutatorcombohostileterritory.sc2mod",
+    "mods/mutators/mutatorcombohotarethenukes.sc2mod",
+    "mods/mutators/mutatorcombohotncold.sc2mod",
+    "mods/mutators/mutatorcomboinfectiondetected.sc2mod",
+    "mods/mutators/mutatorcomboinnerpower.sc2mod",
+    "mods/mutators/mutatorcomboinstantkarma.sc2mod",
+    "mods/mutators/mutatorcombointhenameoflove.sc2mod",
+    "mods/mutators/mutatorcombokillbotwars.sc2mod",
+    "mods/mutators/mutatorcomboknockknock.sc2mod",
+    "mods/mutators/mutatorcombolockedandloaded.sc2mod",
+    "mods/mutators/mutatorcombolunarnewyear.sc2mod",
+    "mods/mutators/mutatorcombomagneticpull.sc2mod",
+    "mods/mutators/mutatorcombomassmanufacturing.sc2mod",
+    "mods/mutators/mutatorcombomastersofmidnight.sc2mod",
+    "mods/mutators/mutatorcombomediablackout.sc2mod",
+    "mods/mutators/mutatorcombomedievaltimes.sc2mod",
+    "mods/mutators/mutatorcombomemorableboss.sc2mod",
+    "mods/mutators/mutatorcombomomoneymoproblems.sc2mod",
+    "mods/mutators/mutatorcombomothstotheflame.sc2mod",
+    "mods/mutators/mutatorcombomovingfees.sc2mod",
+    "mods/mutators/mutatorcombomultitaskingtrainer.sc2mod",
+    "mods/mutators/mutatorcombomybots!.sc2mod",
+    "mods/mutators/mutatorcombonegativereinforcement.sc2mod",
+    "mods/mutators/mutatorcomboneversaydie.sc2mod",
+    "mods/mutators/mutatorcombonightdrive.sc2mod",
+    "mods/mutators/mutatorcombonuclearfamily.sc2mod",
+    "mods/mutators/mutatorcombooccupationalhazard.sc2mod",
+    "mods/mutators/mutatorcomboofminesandminers.sc2mod",
+    "mods/mutators/mutatorcomboofonemind.sc2mod",
+    "mods/mutators/mutatorcombooneforall.sc2mod",
+    "mods/mutators/mutatorcomboonslaught.sc2mod",
+    "mods/mutators/mutatorcombooperationcooperation.sc2mod",
+    "mods/mutators/mutatorcomboopportunitiesunleashed.sc2mod",
+    "mods/mutators/mutatorcombooutoforder.sc2mod",
+    "mods/mutators/mutatorcombooverclocked.sc2mod",
+    "mods/mutators/mutatorcombooverwhelmingpower.sc2mod",
+    "mods/mutators/mutatorcombopaintrain.sc2mod",
+    "mods/mutators/mutatorcomboperfectstorm.sc2mod",
+    "mods/mutators/mutatorcomboportalpower.sc2mod",
+    "mods/mutators/mutatorcombopriceofprogress.sc2mod",
+    "mods/mutators/mutatorcombopure vengeance.sc2mod",
+    "mods/mutators/mutatorcomboquickkillers.sc2mod",
+    "mods/mutators/mutatorcomboradiationzone.sc2mod",
+    "mods/mutators/mutatorcomborailroadswitch.sc2mod",
+    "mods/mutators/mutatorcomboresilientrifts.sc2mod",
+    "mods/mutators/mutatorcomborestinpeace.sc2mod",
+    "mods/mutators/mutatorcomboretribution.sc2mod",
+    "mods/mutators/mutatorcomborisefromashes.sc2mod",
+    "mods/mutators/mutatorcomboroboticrevival.sc2mod",
+    "mods/mutators/mutatorcomborubberandglue.sc2mod",
+    "mods/mutators/mutatorcombosafetyviolation.sc2mod",
+    "mods/mutators/mutatorcomboscaryscavengers.sc2mod",
+    "mods/mutators/mutatorcomboseasonofgiving.sc2mod",
+    "mods/mutators/mutatorcombosecretstorm.sc2mod",
+    "mods/mutators/mutatorcombosharedpain.sc2mod",
+    "mods/mutators/mutatorcomboshieldsup.sc2mod",
+    "mods/mutators/mutatorcomboshiningbright.sc2mod",
+    "mods/mutators/mutatorcomboshirchaos.sc2mod",
+    "mods/mutators/mutatorcomboshuttlesurprise.sc2mod",
+    "mods/mutators/mutatorcombosickmicro.sc2mod",
+    "mods/mutators/mutatorcombosilentkiller.sc2mod",
+    "mods/mutators/mutatorcomboslowandsteady.sc2mod",
+    "mods/mutators/mutatorcombospearofyourdoom.sc2mod",
+    "mods/mutators/mutatorcombospecterofdeath.sc2mod",
+    "mods/mutators/mutatorcombosurvivalofthefittest.sc2mod",
+    "mods/mutators/mutatorcombotaxday.sc2mod",
+    "mods/mutators/mutatorcombotempleofpain.sc2mod",
+    "mods/mutators/mutatorcombotempleofrebirth.sc2mod",
+    "mods/mutators/mutatorcombotempleofterror.sc2mod",
+    "mods/mutators/mutatorcomboterrazineoverload.sc2mod",
+    "mods/mutators/mutatorcomboterrorsinthemist.sc2mod",
+    "mods/mutators/mutatorcombothanksgiving.sc2mod",
+    "mods/mutators/mutatorcombotheascended.sc2mod",
+    "mods/mutators/mutatorcombotheleagueofvermillains.sc2mod",
+    "mods/mutators/mutatorcombothelongestnight.sc2mod",
+    "mods/mutators/mutatorcombothequickandtheundead.sc2mod",
+    "mods/mutators/mutatorcombothinkfast.sc2mod",
+    "mods/mutators/mutatorcombothunderdome.sc2mod",
+    "mods/mutators/mutatorcombotimelock.sc2mod",
+    "mods/mutators/mutatorcombotogetherforever.sc2mod",
+    "mods/mutators/mutatorcombotrainofpain.sc2mod",
+    "mods/mutators/mutatorcombotrainofthedead.sc2mod",
+    "mods/mutators/mutatorcombotrifecta.sc2mod",
+    "mods/mutators/mutatorcomboultimateprice.sc2mod",
+    "mods/mutators/mutatorcomboundermined.sc2mod",
+    "mods/mutators/mutatorcombounseenthreat.sc2mod",
+    "mods/mutators/mutatorcombounstableenvironment.sc2mod",
+    "mods/mutators/mutatorcomboupandatom.sc2mod",
+    "mods/mutators/mutatorcombourbanwarfare.sc2mod",
+    "mods/mutators/mutatorcombowarishell.sc2mod",
+    "mods/mutators/mutatorcombowarpzone.sc2mod",
+    "mods/mutators/mutatorcombowatchtheskies.sc2mod",
+    "mods/mutators/mutatorcombowelltrained.sc2mod",
+    "mods/mutators/mutatorcombowhatgoesaround.sc2mod",
+    "mods/mutators/mutatorcombowhatwedointheshadows.sc2mod",
+    "mods/mutators/mutatorcombowhiteout.sc2mod",
+    "mods/mutators/mutatorcombowornoutwelcome.sc2mod",
+    "mods/mutators/mutatorconcussiveattacks.sc2mod",
+    "mods/mutators/mutatorcustom.sc2mod",
+    "mods/mutators/mutatorcyclerandomly.sc2mod",
+    "mods/mutators/mutatordarkness.sc2mod",
+    "mods/mutators/mutatordiffusion.sc2mod",
+    "mods/mutators/mutatordoubleedged.sc2mod",
+    "mods/mutators/mutatoreconomiccrisis.sc2mod",
+    "mods/mutators/mutatoreminentdomain.sc2mod",
+    "mods/mutators/mutatorentomb.sc2mod",
+    "mods/mutators/mutatorevolution.sc2mod",
+    "mods/mutators/mutatorfear.sc2mod",
+    "mods/mutators/mutatorfirefight.sc2mod",
+    "mods/mutators/mutatorfireworks.sc2mod",
+    "mods/mutators/mutatorfoodhunt.sc2mod",
+    "mods/mutators/mutatorgiftexchange.sc2mod",
+    "mods/mutators/mutatorhardenedwill.sc2mod",
+    "mods/mutators/mutatorheroesfromthestorm.sc2mod",
+    "mods/mutators/mutatorinspiration.sc2mod",
+    "mods/mutators/mutatorjustdie.sc2mod",
+    "mods/mutators/mutatorkillbots.sc2mod",
+    "mods/mutators/mutatorlaserdrill.sc2mod",
+    "mods/mutators/mutatorlavaburst.sc2mod",
+    "mods/mutators/mutatorlifeleech.sc2mod",
+    "mods/mutators/mutatorlongrange.sc2mod",
+    "mods/mutators/mutatormagnificent.sc2mod",
+    "mods/mutators/mutatormicrotransactions.sc2mod",
+    "mods/mutators/mutatormissilemadness.sc2mod",
+    "mods/mutators/mutatormomentofsilence.sc2mod",
+    "mods/mutators/mutatormutuallyassureddestruction.sc2mod",
+    "mods/mutators/mutatornaughtyornice.sc2mod",
+    "mods/mutators/mutatornukes.sc2mod",
+    "mods/mutators/mutatororbitalstrike.sc2mod",
+    "mods/mutators/mutatoroutbreak.sc2mod",
+    "mods/mutators/mutatorphotonoverload.sc2mod",
+    "mods/mutators/mutatorpolarity.sc2mod",
+    "mods/mutators/mutatorpropagators.sc2mod",
+    "mods/mutators/mutatorpsionicawakening.sc2mod",
+    "mods/mutators/mutatorpullofthevoid.sc2mod",
+    "mods/mutators/mutatorpurifierbeam.sc2mod",
+    "mods/mutators/mutatorredenvelopes.sc2mod",
+    "mods/mutators/mutatorselfdestruction.sc2mod",
+    "mods/mutators/mutatorsharedsupply.sc2mod",
+    "mods/mutators/mutatorshortsighted.sc2mod",
+    "mods/mutators/mutatorsidestep.sc2mod",
+    "mods/mutators/mutatorspeedfreaks.sc2mod",
+    "mods/mutators/mutatortemporalfield.sc2mod",
+    "mods/mutators/mutatortimewarp.sc2mod",
+    "mods/mutators/mutatortornadoes.sc2mod",
+    "mods/mutators/mutatortotaleclipse.sc2mod",
+    "mods/mutators/mutatortrickortreat.sc2mod",
+    "mods/mutators/mutatorvertigo.sc2mod",
+    "mods/mutators/mutatorvoidreanimators.sc2mod",
+    "mods/mutators/mutatorvoidrifts.sc2mod",
+    "mods/mutators/mutatorwalkinginfested.sc2mod",
+    "mods/mutators/mutatorwemoveunseen.sc2mod",
+    "mods/mutators/mutatorwidowmaker.sc2mod",
+    "mods/novabasic03.sc2mod",
+    "mods/novastoryassets.sc2mod",
+    "mods/starcoop/commanders/arcturusmengsk.sc2mod",
+    "mods/starcoop/commanders/egonstetmann.sc2mod",
+    "mods/starcoop/starcoop.sc2mod",
+    "mods/swarm.sc2mod",
+    "mods/swarmmulti.sc2mod",
+    "mods/void.sc2mod",
+    "mods/voidmulti.sc2mod",
+    "mods/voidprologue.sc2mod",
+    "mods/war3.sc2mod",
+    "mods/war3data.sc2mod",
+    "mods/warcoop.sc2mod",
+    "mods/warcoop/legends/gromhellscream.sc2mod",
+    "mods/warcoop/legends/jainaproudmoore.sc2mod",
+    "mods/warcoop/legends/malfurionstormrage.sc2mod",
+    "mods/warcoop/progression/equipments.sc2mod",
+    "mods/warcoop/warclassic.sc2mod",
+    "mods/warcoop/warclassicsystem.sc2mod",
+    "mods/warcoop/warcoopcore.sc2mod",
+    "mods/warcoop/warcoopdata.sc2mod",
+    "mods/warcoop/warcore.sc2mod",
+    "mods/warcoop/warmeleeai.sc2mod",
+    "mods/warcoop/warterraintemp.sc2mod"
+  ]
+}

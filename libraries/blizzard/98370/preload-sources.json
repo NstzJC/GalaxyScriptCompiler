@@ -1,0 +1,110 @@
+{
+  "build": "B98370-WIN",
+  "root": "84197ed58a0329fa79cc9426e07e5fb3",
+  "sources": {
+    "Core": {
+      "PreloadAssetDB.txt": {
+        "ekey": "29da3f5abbd6fa6f2e77812e490fbd4d",
+        "ckey": "d19118f7082f9ef180461a523c28fb58",
+        "size": 118877,
+        "blte_sha256": "9ba1cf846f3e5ce6d8cb6777da140924e47595eabd8fd8a60576327689d0ff66"
+      },
+      "TerrainData.xml": {
+        "ekey": "9ab9f04f306698ed1ba6dc3e9085d6c2",
+        "ckey": "eb3dd5681c5e11b314a215a23a794c87",
+        "size": 3460,
+        "blte_sha256": "74e3ae2f351286aeed4881085a5eabfddb2e7af6380a5a2a670d3df877cbaf47"
+      },
+      "LightData.xml": {
+        "ekey": "f546a2eeb826606e33c028d6b16551c6",
+        "ckey": "bb74b0fafeeef5b32ab16bd86384eba1",
+        "size": 14404,
+        "blte_sha256": "6c86f9f6255d155cc94c02acd8af2108e97c4b779c0c90697a15cbb0a56b7467"
+      },
+      "WaterData.xml": {
+        "ekey": "c568eeb2698a0e7ed6912370358a234f",
+        "ckey": "59249a9451eeaf907b3cbd7a7e184fc5",
+        "size": 1499,
+        "blte_sha256": "f53c1dc2db4cb2d68a5bce72eb99c48c629a1da94ebf3ea2cde033095e509dea"
+      }
+    },
+    "Liberty": {
+      "PreloadAssetDB.txt": {
+        "ekey": "b451b6e156d9a54093bdff3e1698f1bc",
+        "ckey": "97a1836f77964eb61e7abd0aee5ae13c",
+        "size": 10062217,
+        "blte_sha256": "d8ab00f063ee1f86d21a663c0f83d439d80550f18b8804a5756dac3ebd82ac7b"
+      },
+      "TerrainData.xml": {
+        "ekey": "a29cc41c9756733d75410e86c3271eb1",
+        "ckey": "16025acea1bc937ada6bfd2089a05c63",
+        "size": 24354,
+        "blte_sha256": "6d69c5b22b4dfd657d30258b2c0dcf4bbd39283727f069919236163bdbac11af"
+      },
+      "LightData.xml": {
+        "ekey": "90ccfcd27960091531afe0174e8e5607",
+        "ckey": "7c470431f51843ea85fddb85d7523b7e",
+        "size": 562079,
+        "blte_sha256": "2d6377649f67571a7ceb1e7c2c19db0d40a9f8c492d20d9e0680ccfc07be356f"
+      },
+      "WaterData.xml": {
+        "ekey": "2224f06b5a6b3f81e28f537f8542da85",
+        "ckey": "0da7224fa62ef4dba7f1db1f00380234",
+        "size": 7980,
+        "blte_sha256": "2b354ab02c4ddb88cace513b89e57588d254131c903493ddbbaeb894bb20bf98"
+      }
+    },
+    "Swarm": {
+      "PreloadAssetDB.txt": {
+        "ekey": "ad77f567015328bcbb281dc02c426a05",
+        "ckey": "3dde0cef397150f2dacfcf03e56483f8",
+        "size": 1960859,
+        "blte_sha256": "e59a4e4dd66f48b0a6d9d442aa48609a6d3120953d460be172427025ab973494"
+      },
+      "TerrainData.xml": {
+        "ekey": "f72673e81a053b84ad63c33cb4900932",
+        "ckey": "4f62900fe2426b0468bcbe74b61e62c9",
+        "size": 44631,
+        "blte_sha256": "ad7da19519e732b46cd4e5044a83ed5984ce59cd208f3797ed7eecbd91dfc22b"
+      },
+      "LightData.xml": {
+        "ekey": "3575eaf701b6aa40d41c5c06ad22cff9",
+        "ckey": "faf403d6d62daa832037065a40487df4",
+        "size": 50125,
+        "blte_sha256": "6e4dd1bce7f0f44b471e390e68e002c21bd0684c0a4c1333af5380e08fc13fc0"
+      },
+      "WaterData.xml": {
+        "ekey": "563be4366dcc0d175c3a96004a6c7d88",
+        "ckey": "7aaf507412067bba343856ccc5e0c784",
+        "size": 4798,
+        "blte_sha256": "e33f52b6cd10f060eae4e40a1b025fe24613e6d88fac8e1653612c18640bbccf"
+      }
+    },
+    "Void": {
+      "PreloadAssetDB.txt": {
+        "ekey": "d517495a81f99d51f5c53f81143a6dd1",
+        "ckey": "2e820ddca2359b6af824ade5a2d38272",
+        "size": 2350807,
+        "blte_sha256": "d8162d0611a1d22f4c809c14db7a0902676eb63f20e32350575947e7a4d35673"
+      },
+      "TerrainData.xml": {
+        "ekey": "2ac34c23aabc1770eb9be533ade0b8e0",
+        "ckey": "3e3a5a80e1d188da75d2a353ec36eefc",
+        "size": 56276,
+        "blte_sha256": "da0879310843a3bc2fbaff48df5b2ab94d07a177779a8301a9d66740c8bc3b24"
+      },
+      "LightData.xml": {
+        "ekey": "5786307cbb5575ab7c55a7792e446287",
+        "ckey": "02d6db6bb23c3c01bd79206330bd47a7",
+        "size": 127823,
+        "blte_sha256": "1939262b3ecba3b51f4775f82ee2822d7faff7fd492433dbe624d85fc2613eba"
+      },
+      "WaterData.xml": {
+        "ekey": "863c44d37e86dcd605c9a27bb8a2250f",
+        "ckey": "e1f8f68f0a41b6fbab4b326b1f8f2409",
+        "size": 1226,
+        "blte_sha256": "ba12d022f3096788b82d3008d8c6b1d8d7918f3ac228a3a7ee828abb74164d71"
+      }
+    }
+  }
+}

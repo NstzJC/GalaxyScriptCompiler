@@ -1,0 +1,80 @@
+{
+  "source": "tstory01.SC2Map",
+  "triggers_sha256": "12ce152e25ed2ed240cdee5cf9c3a0df330dbd9eeea5008509dab952f437776a",
+  "triggerstrings_sha256": "5fb687934afd0ff3ec94079b89e2ca67c24cc7bbb5b86d11c4010e7d6bb863a5",
+  "types": [
+    "FunctionDef",
+    "Structure",
+    "Variable"
+  ],
+  "groups": [
+    {
+      "sha256": "98ede309ec6350e39e462c0045f2ac436e4ea38f10f48ff31c6690930fb70772",
+      "parts": [
+        {
+          "reference": "0C451DDA",
+          "sha256": "98ede309ec6350e39e462c0045f2ac436e4ea38f10f48ff31c6690930fb70772",
+          "names": {
+            "Variable[2]": "AnimOld",
+            "Variable[3]": "AnimNew"
+          }
+        }
+      ]
+    },
+    {
+      "sha256": "bd9dda532c73e828fa78ef0454bdc19e3014ff81e40a71d3cb20428b5f065bc3",
+      "parts": [
+        {
+          "reference": "7E7C9458",
+          "sha256": "bd9dda532c73e828fa78ef0454bdc19e3014ff81e40a71d3cb20428b5f065bc3",
+          "names": {
+            "Parameter[1]": "index"
+          }
+        }
+      ]
+    },
+    {
+      "sha256": "006a56b7e7047d44ccfd7858f9b3130abe8432bb15f4deb910819980f5170242",
+      "parts": [
+        {
+          "reference": "838A5069",
+          "sha256": "73af994f6a673e853b417c59dccf33f0a43358ae91ce41f08a84bfee69e69464",
+          "names": {
+            "Parameter[1]": "ActorID",
+            "Variable[1]": "NodeID"
+          }
+        },
+        {
+          "reference": "C9D85F22",
+          "sha256": "8ebf19b6b681db84343f379c1ec31fe086b1847aa0cdb6517e2c70ff0ee5f092",
+          "names": {
+            ".": "Get BGActor"
+          }
+        },
+        {
+          "reference": "26DAF092",
+          "sha256": "c4e38be67299bc16a5065b0a8dba52c3994d5d06231eaf8210abffe47644348d",
+          "names": {
+            ".": "BGActors"
+          }
+        },
+        {
+          "reference": "CA356417",
+          "sha256": "84ebb894a379ca6d6bcd46d462d471b81ee280ed0fc8a6c3a8bd29d259b32bb8",
+          "names": {
+            "Variable[3]": "Timer",
+            "Variable[5]": "Nodes"
+          }
+        },
+        {
+          "reference": "C06C599B",
+          "sha256": "5f34fd0e8ec2a6f6192c1f8ca8f12b94947ba8c7d0b07513e10d49a42c65c86f",
+          "names": {
+            "Variable[2]": "Target",
+            "Variable[8]": "ActionTrigger"
+          }
+        }
+      ]
+    }
+  ]
+}
