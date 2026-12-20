@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,14 +7,14 @@ name = "GalaxyScriptCompiler"
 dynamic = ["version"]
 description = "Offline Galaxy script checking, generation and map builds for StarCraft II"
 readme = "README.en.md"
-license = { file = "LICENSE" }
+license = "Apache-2.0 AND LicenseRef-Blizzard"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
 keywords = ["starcraft2", "sc2", "galaxy", "compiler", "linter", "static-analysis", "trigger"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Environment :: Console",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",

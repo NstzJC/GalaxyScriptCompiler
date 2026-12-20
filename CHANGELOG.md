@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+- Change the license for original code and documentation from GPL-3.0 to Apache-2.0. Include a bilingual NOTICE in source archives and wheels clarifying that Blizzard retains all rights to its bundled libraries and game materials.
+
 ## [0.7.0]
 
 - Use `GalaxyScriptCompiler` for the distribution and command, and `galaxy_script_compiler` for Python imports and module execution.

@@ -11,6 +11,9 @@ def main():
     from galaxy_script_compiler.official import default_build_dir
     installed = distribution("GalaxyScriptCompiler")
     assert installed.version == __version__
+    assert installed.metadata["License-Expression"] == "Apache-2.0 AND LicenseRef-Blizzard"
+    assert "Apache License" in (installed.read_text("licenses/LICENSE") or "")
+    assert "Blizzard Entertainment, Inc." in (installed.read_text("licenses/NOTICE") or "")
     entries = installed.entry_points
     assert {e.name for e in entries if e.group == "console_scripts"} == {"GalaxyScriptCompiler"}
     output = subprocess.check_output(["GalaxyScriptCompiler", "--version"], text=True)

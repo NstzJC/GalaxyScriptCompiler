@@ -370,7 +370,7 @@ python -m unittest discover -s tests -v
 
 ## 开源协议
 
-checker 工具代码基于 **GNU General Public License v3.0 (GPL-3.0)** 协议开源。暴雪 Galaxy 库的来源记录在各构建目录的 `catalog.json` 中。[工具代码协议](LICENSE)
+GalaxyScriptCompiler 的原创代码和文档采用 [Apache License 2.0](LICENSE)。随附的官方 Galaxy 库及相关游戏资料的著作权及其他权利均归暴雪娱乐（Blizzard Entertainment, Inc.）所有，不适用 Apache-2.0。详见[权利声明](NOTICE)和[文件来源清单](libraries/blizzard/98370/catalog.json)。
 
 ## 免责声明
 

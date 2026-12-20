@@ -23,7 +23,7 @@ SC2Mod mods ──────────┘          ├── Compilation che
                                  └── Map builds and read-back checks
 ```
 
-**Python 3.10+** · **Pure Python core** · **Offline operation** · **SC2Editor Build 98370** · **GPL-3.0**
+**Python 3.10+** · **Pure Python core** · **Offline operation** · **SC2Editor Build 98370** · [**Apache-2.0**](#license)
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Scope and limitations](#scope-and-limitations) · [CLI and API reference](REFERENCE.md)
 
@@ -320,6 +320,8 @@ The independent comparison recorded 32 observations. Six XML bodies were truncat
 
 ## License
 
-The tool code is licensed under [GNU GPL v3.0](LICENSE). The [library catalog](libraries/blizzard/98370/catalog.json) records the sources of the bundled Blizzard Galaxy libraries.
+GalaxyScriptCompiler's original code and documentation are licensed under the [Apache License 2.0](LICENSE).
+
+**Blizzard Entertainment, Inc.** retains all rights, including copyright, in the bundled StarCraft II Galaxy libraries, scripts, trigger definitions and localized text originating from Blizzard. Apache-2.0 does not cover these materials. See the [rights notice](NOTICE) and [library catalog](libraries/blizzard/98370/catalog.json).
 
 This is an independent, unofficial community project. It is not affiliated with, endorsed by or sponsored by Blizzard Entertainment.

@@ -23,7 +23,7 @@ SC2Mod 模组 ──────────┘          ├── 编译检查�
                                  └── 地图构建与复检
 ```
 
-**Python 3.10+** · **纯 Python 核心** · **支持离线运行** · **SC2Editor Build 98370** · **GPL-3.0**
+**Python 3.10+** · **纯 Python 核心** · **支持离线运行** · **SC2Editor Build 98370** · [**Apache-2.0**](#许可)
 
 [快速开始](#快速开始) · [工作原理](#工作原理) · [支持范围与限制](#支持范围与限制) · [命令与 API 参考](REFERENCE.zh-CN.md)
 
@@ -320,6 +320,8 @@ for error in result.errors:
 
 ## 许可
 
-工具代码采用 [GNU GPL v3.0](LICENSE)。随附的暴雪 Galaxy 库来源见[库目录清单](libraries/blizzard/98370/catalog.json)。
+GalaxyScriptCompiler 的原创代码和文档采用 [Apache License 2.0](LICENSE)。
+
+随附的《星际争霸Ⅱ》官方 Galaxy 库、脚本、触发器定义和本地化文本的著作权及其他权利均归**暴雪娱乐（Blizzard Entertainment, Inc.）**所有。Apache-2.0 不适用于这些资料。详见[权利声明](NOTICE)和[文件来源清单](libraries/blizzard/98370/catalog.json)。
 
 本项目为独立的非官方社区工具，与暴雪娱乐无隶属关系，亦未获得其认可或赞助。

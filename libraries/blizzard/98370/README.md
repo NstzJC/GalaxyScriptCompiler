@@ -1,5 +1,7 @@
 # Build 98370 官方 Galaxy 库
 
+本目录收录的《星际争霸Ⅱ》官方 Galaxy 库、脚本、触发器定义和本地化文本的著作权及其他权利均归暴雪娱乐（Blizzard Entertainment, Inc.）所有。项目的 Apache-2.0 许可不适用于这些资料。详见[权利声明](../../../NOTICE)和[文件来源清单](catalog.json)。
+
 在 checker 源码目录运行以下命令。地图路径可以指向组件目录或 MPQ 归档。
 
 ```powershell

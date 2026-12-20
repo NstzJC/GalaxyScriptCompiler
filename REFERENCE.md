@@ -356,7 +356,7 @@ python -m unittest discover -s tests -v
 
 ## License
 
-The checker code is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. The provenance of the Blizzard Galaxy libraries is recorded in each build's `catalog.json`. [Checker license](LICENSE)
+GalaxyScriptCompiler's original code and documentation are licensed under the [Apache License 2.0](LICENSE). Blizzard Entertainment, Inc. retains all rights, including copyright, in the bundled Blizzard Galaxy libraries and related game materials. Apache-2.0 does not cover these materials. See the [rights notice](NOTICE) and [library catalog](libraries/blizzard/98370/catalog.json).
 
 ## Disclaimer
 
