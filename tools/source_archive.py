@@ -25,7 +25,8 @@ def project_version(root: Path) -> str:
 def source_files(root: Path) -> dict[str, str | None]:
     files = dict.fromkeys([
         ".github/workflows/ci.yml", ".gitignore", "CHANGELOG.md", "LICENSE", "pyproject.toml",
-        "README.md", "README.zh-CN.md", "REFERENCE.md", "REFERENCE.zh-CN.md",
+        "README.md", "README.en.md", "README.zh-CN.md", "docs/english.svg",
+        "REFERENCE.md", "REFERENCE.zh-CN.md",
         "tools/source_archive.py", f"{PACKAGE}/tables.json", "tests/smoke_installed.py",
         "libraries/battlenet/.gitignore", "libraries/battlenet/README.md",
         "libraries/blizzard/.gitattributes", "libraries/blizzard/verify.py",

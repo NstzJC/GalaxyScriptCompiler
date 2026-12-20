@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "GalaxyScriptCompiler"
 dynamic = ["version"]
 description = "Offline Galaxy script checking, generation and map builds for StarCraft II"
-readme = "README.md"
+readme = "README.en.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 keywords = ["starcraft2", "sc2", "galaxy", "compiler", "linter", "static-analysis", "trigger"]

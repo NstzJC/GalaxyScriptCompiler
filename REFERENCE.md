@@ -1,6 +1,6 @@
 # GalaxyScriptCompiler reference
 
-[Back to the README](README.md) · [简体中文](REFERENCE.zh-CN.md)
+[Back to the README](README.en.md) · [简体中文](REFERENCE.zh-CN.md)
 
 [Generation and builds](#offline-generation-and-builds) · [Dependencies](#offline-inspection) · [Map modes](#map-modes) · [Automation](#for-ai-agents-and-ci) · [Examples](#command-examples) · [Diagnostics](#diagnostic-status--coverage)
 

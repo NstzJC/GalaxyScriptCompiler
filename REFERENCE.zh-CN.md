@@ -1,6 +1,6 @@
 # GalaxyScriptCompiler 使用参考
 
-[返回中文首页](README.zh-CN.md) · [English](REFERENCE.md)
+[返回中文首页](README.md) · [English](REFERENCE.md)
 
 [生成与构建](#生成与构建) · [本机依赖与诊断](#本机依赖与诊断) · [地图检查模式](#地图检查模式) · [自动化检查](#自动化检查) · [命令示例](#命令示例) · [检查结果状态与覆盖范围](#检查结果状态与覆盖范围)
 
