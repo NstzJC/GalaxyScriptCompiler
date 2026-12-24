@@ -588,6 +588,21 @@ def _layout_gap(name: str, count: int, records: list[dict]) -> dict:
     return gap
 
 
+def _jump_blocker(site: dict, records) -> dict | None:
+    """A same-function lead, never evidence of an actual jump distance."""
+    file, function, reason = (site.get(key) for key in ("file", "function", "reason"))
+    if not file or not function or not reason:
+        return None
+    matches = [r for r in records if r.get("file") == file and r.get("function") == function]
+    if len(matches) != 1:
+        return None
+    causes = [b for b in matches[0].get("blockers", ())
+              if b.get("file") == file and b.get("reason") == reason]
+    if len(causes) == 1 and causes[0].get("count", 1) == 1:
+        return dict(causes[0], function=function)
+    return None
+
+
 @dataclass
 class CheckResult:
     ok: bool
@@ -724,6 +739,9 @@ class CheckResult:
             gap = {"id": "jump_offset_bounds"}
             if missing:
                 gap.update(count=len(missing), first=missing[0])
+                lead = _jump_blocker(missing[0], self.stats.get("unmeasured_functions", ()))
+                if lead:
+                    gap["first_blocker"] = lead
             gaps.append(gap)
         image = self.stats.get("bytecode", {})
         for name in ("unmeasured_functions", "unmeasured_global_initializers"):

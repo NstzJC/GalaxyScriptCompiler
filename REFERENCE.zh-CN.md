@@ -99,6 +99,8 @@ python -m galaxy_script_compiler MyMap.SC2Map --offline --verify-compile --expec
 
 完整报告中的 `stats.function_layouts` 逐个列出定义位置和已计量字节数，未知值为 `null`。查看 `stats.unmeasured_functions`、`stats.unmeasured_global_initializers` 对应项的 `blockers` 可定位未完成原因。摘要在 `verification.gaps` 中保留首个阻碍 `first_blocker`，并按受影响记录数列出前五类 `blocker_counts`。比较工具分别列出 `moved_jumps`、`removed_jumps`、`lost_jump_coverage`、`new_unmeasured_jumps` 与无法配对的 `unresolved_jumps`。位置移动是按文件、函数和关键字的唯一候选推断，仍需核对源码。
 
+`jump_offset_bounds` 中的 `first_blocker` 为首个偏移未知的跳转提供排查线索。仅在同一文件、同一函数中有唯一操作与该原因匹配时提供。偏移量仍需通过布局测量确认。
+
 自定义官方库可以继续用于前端检查。严格编译还要求目录构建、依赖图的编辑器摘要及实际加载的官方脚本 SHA-256 与 Build 98370 证据一致。复用 Python `OfficialLibraries` 时请保持地图和 `DocumentInfo` 的依赖声明一致。切换地图或修改依赖后重新创建这个对象。
 
 ## 命令示例

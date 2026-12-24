@@ -96,6 +96,8 @@ Save full `--json` reports before and after an edit, then run `python -m galaxy_
 
 Full reports list definition locations and sizes in `stats.function_layouts`, using `null` for unknown sizes. Inspect `blockers` under `stats.unmeasured_functions` and `stats.unmeasured_global_initializers` for causes. Summaries show `first_blocker` and the top five `blocker_counts` by affected records in `verification.gaps`. Compare `moved_jumps`, `removed_jumps`, `lost_jump_coverage`, `new_unmeasured_jumps` and `unresolved_jumps` separately. A move is inferred from a unique candidate in the same file and function with the same keyword. Review source changes to confirm it.
 
+The `jump_offset_bounds` gap may include `first_blocker` for its first unknown jump. This is a unique operation with the same reason in the same file and function. It is a lead for investigation. The offset remains unknown until the layout is measured.
+
 Custom official libraries remain usable for frontend checks. Compile verification also requires a matching catalog build, dependency graph editor hash and SHA-256 evidence for loaded official scripts. Recreate Python `OfficialLibraries` when switching maps or editing dependency declarations in `DocumentInfo`.
 
 ## Command examples
