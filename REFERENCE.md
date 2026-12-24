@@ -90,6 +90,8 @@ For either UTF-8 JSON format, follow these steps.
 
 Diagnostics keep the original `line` and `column`. Some type errors also provide an `expression` range to locate the offending value. Lines and columns start at 1 and the end is exclusive. Disabling engine signatures with `--no-builtin-natives` prevents `compile_verified` from passing.
 
+An `e_paramTypeMismatch` diagnostic includes `argument` with `callee`, one-based `parameter`, `expected` and `actual` type names. Generated trigger calls use the callee and parameter to locate `argument_origin`. Only the first failed conversion in each call is reported.
+
 Save full `--json` reports before and after an edit, then run `python -m galaxy_script_compiler.compare_coverage before.json after.json`. Exit 1 calls for review of changes to the entry, selected mode or include trace, missing or moved jump sites, new unmeasured functions, regressions in stage coverage, or a failed frontend gate. Exit 0 indicates no such regression was detected. Check the selected verification gate separately. Exit 2 rejects unusable reports, including summaries that lack individual records.
 
 Full reports list definition locations and sizes in `stats.function_layouts`, using `null` for unknown sizes. Inspect `blockers` under `stats.unmeasured_functions` and `stats.unmeasured_global_initializers` for causes. Summaries show `first_blocker` and the top five `blocker_counts` by affected records in `verification.gaps`. Compare `moved_jumps`, `removed_jumps`, `lost_jump_coverage`, `new_unmeasured_jumps` and `unresolved_jumps` separately. A move is inferred from a unique candidate in the same file and function with the same keyword. Review source changes to confirm it.

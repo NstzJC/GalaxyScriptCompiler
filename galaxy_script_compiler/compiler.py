@@ -213,7 +213,8 @@ class _Compilation:
         f, l, c = self.lexer.current_loc()
         self._add_diag(code, f, l, c, detail=detail, severity=severity, category=category)
 
-    def _report_conversion(self, code: str, expected: GType, value: ExprNode, detail: str) -> None:
+    def _report_conversion(self, code: str, expected: GType, value: ExprNode, detail: str,
+                           *, argument: dict | None = None) -> None:
         target = expected.strip_const()
         actual = value.gtype.strip_const()
         reason = None
@@ -224,7 +225,7 @@ class _Compilation:
                 reason = "callback_signature_mismatch"
                 detail = f"{detail} (callback{name} differs at {difference})"
         self._add_diag(code, *self.lexer.current_loc(), description=reason,
-                       detail=detail, expression=value.source_range())
+                       detail=detail, expression=value.source_range(), argument=argument)
 
     def _add_diag(
         self,
@@ -238,6 +239,7 @@ class _Compilation:
         description: Optional[str] = None,
         expression: dict | None = None,
         failed_call: bool = False,
+        argument: dict | None = None,
     ) -> None:
         if severity == "error" and len(self.errors) >= self.max_errors:
             self._suppressed_errors += 1
@@ -269,6 +271,7 @@ class _Compilation:
             source_line=src_line,
             category=category,
             expression=expression,
+            argument=argument,
             editor_line=editor_line,
         )
         diag.editor_order = len(self.warnings) + len(self.errors)
@@ -1715,6 +1718,8 @@ class _Compilation:
                             self._report_conversion(
                                 "e_paramTypeMismatch", ptype, arg,
                                 f"{cname} arg #{idx+1}: expected {ptype.pretty()}, got {arg.gtype.pretty()}",
+                                argument=dict(callee=cname, parameter=idx + 1,
+                                              expected=ptype.pretty(), actual=arg.gtype.pretty()),
                             )
                             break
             ret_t = fn_t.inner if fn_t.inner is not None else self.ts.prim("-")

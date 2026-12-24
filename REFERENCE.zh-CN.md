@@ -93,6 +93,8 @@ python -m galaxy_script_compiler MyMap.SC2Map --offline --verify-compile --expec
 
 诊断中的 `line` 和 `column` 保留报错位置。部分类型错误另附 `expression`，标明需要修改的表达式范围。行和列从 1 起算，结束位置不包含在范围内。`--no-builtin-natives` 关闭原版签名校验，会阻止 `compile_verified` 通过。
 
+`e_paramTypeMismatch` 诊断的 `argument` 包含被调函数 `callee`、从 1 开始的形参序号 `parameter`、期望类型 `expected` 和实际类型 `actual`。生成的触发器脚本优先用函数名和形参序号定位 `argument_origin`。每次调用仅报告首次失败的参数转换。
+
 修复前后各保存一份完整的 `--json` 报告，运行 `python -m galaxy_script_compiler.compare_coverage before.json after.json`。若入口、选稿或已加载的 include 发生变化，跳转丢失或移位，新增了未计量函数，阶段覆盖退步，或新稿未通过前端验收，工具会列出需要复核的项目并退出 1。退出 0 只表示没有发现上述变化，仍要单独看所选验收结果。退出 2 表示报告不可用，摘要不含所需的逐条证据。
 
 完整报告中的 `stats.function_layouts` 逐个列出定义位置和已计量字节数，未知值为 `null`。查看 `stats.unmeasured_functions`、`stats.unmeasured_global_initializers` 对应项的 `blockers` 可定位未完成原因。摘要在 `verification.gaps` 中保留首个阻碍 `first_blocker`，并按受影响记录数列出前五类 `blocker_counts`。比较工具分别列出 `moved_jumps`、`removed_jumps`、`lost_jump_coverage`、`new_unmeasured_jumps` 与无法配对的 `unresolved_jumps`。位置移动是按文件、函数和关键字的唯一候选推断，仍需核对源码。

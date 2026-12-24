@@ -569,7 +569,7 @@ def _check_pass(
             diagnostic.trigger_object = owner.line_origins.get(diagnostic.line)
             diagnostic.xml_path = owner.line_xml_paths.get(diagnostic.line)
             if diagnostic.code == "e_paramTypeMismatch":
-                argument = owner.argument_location(diagnostic.line, diagnostic.detail)
+                argument = owner.argument_location(diagnostic.line, diagnostic.detail, argument=diagnostic.argument)
                 if argument:
                     diagnostic.argument_origin = {"trigger_object": argument[0], "xml_path": argument[1]}
         elif custom_ai and diagnostic.file.startswith(f"{path}!CustomAI#"):
