@@ -63,6 +63,10 @@ GalaxyScriptCompiler MyMap.SC2Map --package-root "D:\StarCraft II" --offline --v
 
 对照编译后端可用 `python -m galaxy_script_compiler.compare_records --code "void F(bool a,bool b){while(a){if(b){breakpoint;break;}}}" --trace`，或传入单个 Galaxy 文件和 `-I`。输出含传统布局、未优化记录、改写轨迹和最终记录。历史字段 `production` 固定为传统布局参照，正式结论请使用普通检查入口。大小和偏移相同也不能证明全部载荷相同。
 
+单个文件或 `--code` 可带 `--function F`，它会启用 `--trace`，将记录轨迹限制在名为 F 的定义中。用 `--function "<global>"` 查看全局初始化。比较范围仍是整个编译单元。在 `initial` 和 `final` 中，跳转补丁的 `target` 保留标签编号，`target_instruction` 给出同一份记录里标签所指的指令编号，无法确定时为 `null`。
+
+函数布局有差异时，`first_unmatched_offset` 提示首个在同一文件、行、列和关键字的所有候选边中都找不到的已知偏移。用从零开始的 `candidate_indices` 查该函数的 `candidate_offsets`。仅在找到同位置候选时提供线索，不推断重复边的一一对应关系，不改变验收结果。
+
 ## 自动化检查
 
 在源码目录运行，或安装后把 `python -m galaxy_script_compiler` 换成 `GalaxyScriptCompiler`。

@@ -58,6 +58,10 @@ Read `source.compile_passes` for each pass and `verification.gaps` for coverage.
 
 For an experimental differential trace, run `python -m galaxy_script_compiler.compare_records --code "void F(bool a,bool b){while(a){if(b){breakpoint;break;}}}" --trace`. You can also pass a standalone Galaxy file and include directories with `-I`. Only the production result determines acceptance. Equal sizes and offsets do not establish equal operands.
 
+For a standalone file or `--code`, `--function F` implies `--trace` and limits the record trace to definitions named F. Use `--function "<global>"` for initializers. The comparison still covers the whole unit. Jump patches in `initial` and `final` keep their label in `target`. Look up `target_instruction` by record ID in the same snapshot to find the instruction behind the label. An unresolved destination is `null`.
+
+For each differing function, `first_unmatched_offset` identifies the first known legacy offset absent from all candidate edges at the same file, line, column and keyword. Its zero-based `candidate_indices` refer to that function's `candidate_offsets`. The hint requires a located candidate and does not pair repeated edges or affect acceptance.
+
 Check StarCraft II Galaxy scripts, maps and mods locally with Python 3.10+ and the standard library. The checker covers the verified frontend rules for SC2Editor Build 98370.
 
 ## For AI agents and CI

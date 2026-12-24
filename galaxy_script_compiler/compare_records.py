@@ -51,11 +51,26 @@ def _selected(stream, function):
 
 
 def _records(stream, function=None):
-    return [dict(id=i, kind=stream.kind[i], opcode=stream.op[i], argument=stream.arg[i],
+    rows = [dict(id=i, kind=stream.kind[i], opcode=stream.op[i], argument=stream.arg[i],
                  previous=stream.prev[i], next=stream.next[i], flag=stream.flag[i],
                  action=stream.actions[i], request=stream.requests[i],
                  target=stream.target[i], references=stream.refs[i], source=stream.source[i], pc=stream.pc[i])
             for i in _selected(stream, function)]
+    # A label has no width. Different labels can lead to the same instruction.
+    # Resolve a run of labels just once, without crossing a function boundary.
+    targets = {}
+    instruction = None
+    for row in reversed(rows):
+        if row["kind"] == 0:
+            instruction = row["id"]
+        elif row["kind"] == 1:
+            instruction = None
+        elif row["kind"] == 2:
+            targets[row["id"]] = instruction
+    for row in rows:
+        if row["kind"] == 7:
+            row["target_instruction"] = targets.get(row["target"])
+    return rows
 
 
 class _Events(list):
@@ -66,6 +81,28 @@ class _Events(list):
     def append(self, event):
         if self.ids is None or event.get("record", event.get("patch")) in self.ids:
             super().append(event)
+
+
+def _unmatched_offset(sites, edges):
+    """Find a known displacement absent from its own source location.
+
+    Unknown edges can change the length of either list. Never pair two
+    branches by index or infer their identity from an equal distance.
+    """
+    positions = defaultdict(list)
+    offsets = defaultdict(set)
+    for index, edge in enumerate(edges):
+        if edge["keyword_source"]:
+            key = (*edge["keyword_source"], edge["keyword"])
+            positions[key].append(index)
+            offsets[key].add(edge["offset"])
+    for i, site in enumerate(sites):
+        if site["offset"] is None:
+            continue
+        key = (site["file"], site["line"], site["column"], site["keyword"])
+        if key in positions and site["offset"] not in offsets[key]:
+            return dict(production_index=i, production=site, candidate_indices=positions[key])
+    return None
 
 
 def _differences(result, layout):
@@ -117,6 +154,9 @@ def _differences(result, layout):
                      min(len(before), len(after)))
             delta["first_edge"] = {"index": n, "production": old[identity][n] if n < len(before) else None,
                                    "candidate": edges[i][n] if n < len(after) else None}
+            unmatched = _unmatched_offset(old[identity], edges[i])
+            if unmatched:
+                delta["first_unmatched_offset"] = unmatched
         changes.append(delta)
     # Global initializers precede all bodies in the linked image, even when
     # the parser encountered some of their sites after a function definition.
@@ -151,13 +191,15 @@ def _first_difference(comparison, image):
     return None
 
 
-def compare(source: str, filename: str = "<inline.galaxy>", *, include_dirs=(), trace=False) -> dict:
+def compare(source: str, filename: str = "<inline.galaxy>", *, include_dirs=(), trace=False,
+            function: str | None = None) -> dict:
     """Use the same source and in-memory include bytes for both layout engines."""
     config = GalaxyCompiler(strict_includes=True, allow_unknown_externs=False, include_dirs=list(include_dirs),
                             layout_backend="layout")
     snapshot = _Snapshot(config)
     result = snapshot.compile(filename, source)
-    return _compare_unit(config, filename, source, snapshot.contents, result, trace)
+    return _compare_unit(config, filename, source, snapshot.contents, result,
+                         trace or function is not None, function=function)
 
 
 def _compare_unit(config, filename, source, contents, result, trace, *, compact=False, function=None):
@@ -189,6 +231,8 @@ def _compare_unit(config, filename, source, contents, result, trace, *, compact=
         stream.gap("different_include_sequence")
     events = None
     if trace:
+        if function is not None:
+            comparison["trace_function"] = function
         comparison["initial"] = _records(stream, function)
         events = _Events(comparison["initial"], function)
     layout = measure_unit(stream, trace=events)
@@ -300,7 +344,7 @@ def main():
     parser.add_argument("file", nargs="?", type=Path)
     parser.add_argument("--code")
     parser.add_argument("--map", type=Path, help="Compare one map or mod offline")
-    parser.add_argument("--function", help="Trace a map function or <global> (implies --trace)")
+    parser.add_argument("--function", help="Trace a function or <global> (implies --trace)")
     parser.add_argument("--compile-mode", choices=("gui", "generated", "save", "saved"))
     parser.add_argument("--package-root", type=Path)
     parser.add_argument("--trigger-locale")
@@ -314,7 +358,7 @@ def main():
     args = parser.parse_args()
     if sum(x is not None for x in (args.map, args.file, args.code)) != 1:
         parser.error("Supply one standalone Galaxy file, --map or --code")
-    if not args.map and any((args.function, args.compile_mode, args.package_root, args.trigger_locale,
+    if not args.map and any((args.compile_mode, args.package_root, args.trigger_locale,
                              args.library_dir, args.depot_cache, args.include_locale, args.dependency_lock, args.region)):
         parser.error("Map options require --map")
     try:
@@ -328,7 +372,7 @@ def main():
         else:
             data = compare(decode_source(args.file.read_bytes()) if args.file else args.code,
                            str(args.file.resolve()) if args.file else "<inline.galaxy>",
-                           include_dirs=args.include_dir, trace=args.trace)
+                           include_dirs=args.include_dir, trace=args.trace, function=args.function)
     except (ValueError, OSError) as exc:
         parser.error(str(exc))
     print(json.dumps(data, ensure_ascii=True))
