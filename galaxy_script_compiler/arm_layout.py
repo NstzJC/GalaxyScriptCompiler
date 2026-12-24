@@ -145,7 +145,7 @@ def resolve_join(self: Layout, *, void_end: bool, immediate: bool = False) -> La
         from .nested_arms import resolve_threaded
         return resolve_threaded(self, void_end=void_end, immediate=immediate)
     # 0xAA2954 copies a return over the unconditional jump to it.
-    shared = 0 if void_end and pending.early_return_copy else pending.shared
+    shared = pending.shared_bytes(void_end=void_end)
     copy_return = (void_end or immediate) and not shared and not pending.folded
     collapse = pending.collapse if shared else ""
     # AA2B4D inverts the adjacent test and removes 71 if the entire
