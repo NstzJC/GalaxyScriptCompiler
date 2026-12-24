@@ -42,7 +42,10 @@ from .symbols import GlobalSymbols, Symbol
 from .typesys import GType, TypeSystem
 
 _PARSER_CAPACITY = 10000  # 0xACAA87 and 0xACD396
-_RETAIN_TOKEN = frozenset((TOK_STRING_LIT, OPS_2["&&"], OPS_2["||"], *(KEYWORDS[name] for name in ("if", "while", "do", "for", "return", "break", "continue"))))
+_RETAIN_TOKEN = frozenset((
+    TOK_STRING_LIT, OPS_2["&&"], OPS_2["||"], *map(ord, "(+-!~"),
+    *(KEYWORDS[name] for name in ("if", "while", "do", "for", "return", "break", "continue")),
+))
 
 @lru_cache(maxsize=1)
 def load_tables() -> dict:
@@ -814,8 +817,10 @@ class _Compilation:
                         elif isinstance(val_stack[-2], ExprNode):
                             sem_val.statement_layout = expressions.discard_pair(val_stack[-4], val_stack[-2])
                             sem_val.discard_barrier = val_stack[-4].discard_barrier or val_stack[-2].discard_barrier
-                elif 218 <= case_id <= 220 and isinstance(sem_val, ExprNode):
-                    sem_val.first_token = getattr(val_stack[-1], "first_token", None)
+                elif (case_id == 214 or 217 <= case_id <= 220) and isinstance(sem_val, ExprNode):
+                    # Grouping and unary plus reuse their operand. Keep both delimiters
+                    # and any prefix operator without changing the diagnostic cursor.
+                    sem_val.first_token = val_stack[-n_rhs]
                     sem_val.last_token = shifted
                 if (case_id in (185, 216, 218, 219, 220, 250) or 231 <= case_id <= 248):
                     if (isinstance(sem_val, ExprNode) and sem_val.value_layout.encoded_bytes is None
