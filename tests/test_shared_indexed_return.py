@@ -54,6 +54,18 @@ class IndexedReturnTests(unittest.TestCase):
                     if not end:
                         self.assertEqual(result["experimental"]["bytes"], size)
 
+    def test_loop_back_edge_threads_before_the_second_store_folds(self):
+        for loop in ("while(s)", "for(;s;)"):
+            for end, offsets in (("", [42, 21, -24, -40]), ("DebugInt(i);", [31, 5, -29])):
+                with self.subTest(loop=loop, end=end):
+                    source = ("int[4] data; void F(int i,bool p,bool s){" + loop +
+                              "{if(p){data[i]=1;}else{data[i]=1;}" + end + "}}")
+                    result = compare_records.compare(source, trace=True)
+                    self.assertEqual(result["comparison"], "same_size_and_offsets")
+                    self.assertEqual([j["offset"] for j in result["production"]["jumps"]], offsets)
+                    rules = [r["rule"] for r in result["rewrites"]]
+                    self.assertIn("share" if end else "thread", rules)
+
     def test_terminal_store_keeps_both_arms(self):
         source = script()
         result = compare_records.compare(source, trace=True)

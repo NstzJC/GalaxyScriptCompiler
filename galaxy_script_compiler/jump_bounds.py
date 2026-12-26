@@ -57,11 +57,14 @@ class _Join:
     then_tail: tuple = ()
     early_thread: bool = False
 
+    @property
+    def packed_indexed_store(self) -> bool:
+        return bool(self.then_tail and self.then_tail[-1][0] in (138, 139, 142, 143))
+
     def shared_bytes(self, *, void_end: bool) -> int:
         # AA2954 runs before the right store folds. The left side may
         # already have a packed opcode or a different base operand.
-        if void_end and (self.early_return_copy or self.early_thread or
-                         self.then_tail and self.then_tail[-1][0] in (138, 139, 142, 143)):
+        if void_end and (self.early_return_copy or self.early_thread or self.packed_indexed_store):
             return 0
         return self.shared
 
@@ -720,7 +723,10 @@ def branch(keyword: Token, condition: ExprNode | None, body: Layout, *,
         # On the first visit a pending jump to an outer 71 is threaded
         # before the else-side instructions can fold and share a suffix.
         pending = body.join
-        if (pending.early_return_copy or pending.early_thread) and not pending.folded:
+        # A pre-test loop's back edge is already a 71. A nested else
+        # join needs its own continuation before its width can be reused.
+        loop_store = loop and pending.void_alternative is None and pending.packed_indexed_store
+        if (pending.early_return_copy or pending.early_thread or loop_store) and not pending.folded:
             body = replace(body, join=replace(pending, shared=0))
         head = body.head
         body = replace(body.resolve_join(void_end=False), head=head)
