@@ -10,6 +10,50 @@ def script(target="data[i]", *, decl="int[4]", value="1", second="1", end="", co
 
 
 class IndexedReturnTests(unittest.TestCase):
+    def test_default_backend_on_plain_if_else(self):
+        # A second control statement would select the record backend.
+        source = "int[4] data; void F(int i,bool p){if(p){data[i]=1;}else{data[i]=1;}}"
+        result = GalaxyCompiler(strict_includes=True, allow_unknown_externs=False).compile("plain", source)
+        self.assertTrue(result.compile_verified)
+        self.assertEqual(result.stats["bytecode"]["bytes"], 38)
+        self.assertEqual([j["offset"] for j in result.stats["jump_sites"]], [19])
+
+    def test_default_backend_at_signed_jump_limit(self):
+        compiler = GalaxyCompiler(strict_includes=True, allow_unknown_externs=False)
+        for offset in (32767, 32768):
+            with self.subTest(offset=offset):
+                # The plain branch spans 19 bytes. Add eight per call and one per breakpoint.
+                calls, padding = divmod(offset - 19, 8)
+                prefix = "DebugInt(1);" * calls + "breakpoint;" * padding
+                source = ("int[4] data; void F(int i,bool p){if(p){" + prefix +
+                          "data[i]=1;}else{data[i]=1;}}")
+                result = compiler.compile("limit", source)
+                self.assertEqual([j["offset"] for j in result.stats["jump_sites"]], [offset])
+                self.assertEqual(result.compile_verified, offset == 32767)
+                self.assertEqual([e.code for e in result.errors],
+                                 [] if offset == 32767 else ["e_jumpOutOfBounds"])
+
+    def test_guard_in_second_arm_preserves_both_stores(self):
+        source = ("int[4] data; void F(int i,bool p,bool q){"
+                  "if(p){data[i]=1;}else{if(q){return;}data[i]=2;}}")
+        result = compare_records.compare(source)
+        self.assertEqual(result["comparison"], "same_size_and_offsets")
+        self.assertEqual([j["offset"] for j in result["production"]["jumps"]], [19, 18])
+
+    def test_store_base_folds_before_terminal_skip(self):
+        for bound, index, size, offset in ((256, "i", 38, 19), (257, "i", 36, 18), (4, "i+1", 44, 22)):
+            store = f"data[{index}]=1;"
+            arms = f"int[{bound}] data; void F(int i,bool p){{if(p){{{store}}}else{{{store}}}"
+            for end in ("", "DebugInt(i);"):
+                with self.subTest(bound=bound, index=index, end=end):
+                    result = compare_records.compare(arms + end + "}", trace=True)
+                    self.assertEqual(result["comparison"], "same_size_and_offsets")
+                    self.assertEqual([j["offset"] for j in result["production"]["jumps"]],
+                                     [5 if end else offset])
+                    self.assertEqual(any(r["rule"] == "share" for r in result["rewrites"]), bool(end))
+                    if not end:
+                        self.assertEqual(result["experimental"]["bytes"], size)
+
     def test_terminal_store_keeps_both_arms(self):
         source = script()
         result = compare_records.compare(source, trace=True)

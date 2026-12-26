@@ -60,14 +60,18 @@ class TraceTargetsTests(unittest.TestCase):
         self.assertIsNone(compare_records._unmatched_offset([site], edges))
 
     def test_cli_function_filter_implies_trace(self):
-        for name in ("F", "missing", "<global>"):
+        for name in ("F", "missing", "", "<global>"):
             data = io.StringIO()
             with patch("sys.argv", ["compare_records", "--code", SOURCE, "--function", name]):
                 with redirect_stdout(data):
                     compare_records.main()
             result = json.loads(data.getvalue())
             self.assertEqual(result["trace_function"], name)
-            self.assertEqual(bool(result["final"]), name != "missing")
+            self.assertEqual(bool(result["final"]), name in ("F", "<global>"))
+            if name in ("missing", ""):
+                self.assertFalse(result["initial"])
+                self.assertFalse(result["rewrites"])
+                self.assertFalse(result["experimental"]["references"])
             self.assertEqual(result["experimental"]["function_count"], 2)
             if name == "<global>":
                 self.assertFalse(any(r["kind"] == 1 for r in result["final"]))
