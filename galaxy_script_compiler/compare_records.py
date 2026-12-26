@@ -76,7 +76,7 @@ def _records(stream, function=None):
 class _Events(list):
     def __init__(self, initial, function):
         super().__init__()
-        self.ids = {row["id"] for row in initial} if function else None
+        self.ids = {row["id"] for row in initial} if function is not None else None
 
     def append(self, event):
         if self.ids is None or event.get("record", event.get("patch")) in self.ids:
@@ -198,11 +198,11 @@ def compare(source: str, filename: str = "<inline.galaxy>", *, include_dirs=(), 
                             layout_backend="layout")
     snapshot = _Snapshot(config)
     result = snapshot.compile(filename, source)
-    return _compare_unit(config, filename, source, snapshot.contents, result,
-                         trace or function is not None, function=function)
+    return _compare_unit(config, filename, source, snapshot.contents, result, trace, function=function)
 
 
 def _compare_unit(config, filename, source, contents, result, trace, *, compact=False, function=None):
+    trace = trace or function is not None
     baseline = result.to_dict(summary=True)
     if not compact:
         baseline["jumps"] = result.stats["jump_sites"]
@@ -315,7 +315,7 @@ def compare_map(path, *, trace=False, function=None, **options):
             local.coverage.pop("prior_passes_verified", None)
             local.refresh_status()
             unit = (*unit[:-1], local)
-        data = _compare_unit(*unit, trace or bool(function), compact=True, function=function)
+        data = _compare_unit(*unit, trace, compact=True, function=function)
         data["unit_index"] = i
         if products:
             # Empty or oversized mains never reach capture. Never zip a
