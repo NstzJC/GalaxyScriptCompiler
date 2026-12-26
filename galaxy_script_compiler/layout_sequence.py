@@ -73,7 +73,7 @@ def resolve_guarded_arms(layout: edges.Layout, void_end: bool) -> edges.Layout:
     alternative = pending.void_alternative if void_end else None
     else_bytes = alternative.encoded_bytes if alternative else pending.else_bytes
     split = len(resolved.sites) - (len(alternative.sites) if alternative else pending.else_sites)
-    shared = 0 if void_end and pending.early_return_copy else pending.shared
+    shared = pending.shared_bytes(void_end=void_end)
     copied = void_end and not shared and not pending.folded
     width = WIDTH[68 if copied else (pending.folded or 71)]
     after = 0 if copied or pending.collapse else 1

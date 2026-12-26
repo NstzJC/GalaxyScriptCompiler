@@ -57,6 +57,15 @@ class _Join:
     then_tail: tuple = ()
     early_thread: bool = False
 
+    def shared_bytes(self, *, void_end: bool) -> int:
+        # At the first visit to the skip, only the left indexed store has
+        # folded. The right store is still 31 or 33. Copying the terminal
+        # return removes the skip before a later visit could share them.
+        if void_end and (self.early_return_copy or
+                         self.then_tail and self.then_tail[-1][0] in (138, 139, 142, 143)):
+            return 0
+        return self.shared
+
 
 @dataclass(frozen=True, slots=True)
 class _Guard:

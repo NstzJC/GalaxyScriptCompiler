@@ -42,7 +42,10 @@ from .symbols import GlobalSymbols, Symbol
 from .typesys import GType, TypeSystem
 
 _PARSER_CAPACITY = 10000  # 0xACAA87 and 0xACD396
-_RETAIN_TOKEN = frozenset((TOK_STRING_LIT, OPS_2["&&"], OPS_2["||"], *(KEYWORDS[name] for name in ("if", "while", "do", "for", "return", "break", "continue"))))
+_RETAIN_TOKEN = frozenset((
+    TOK_STRING_LIT, OPS_2["&&"], OPS_2["||"], *map(ord, "(+-!~"),
+    *(KEYWORDS[name] for name in ("if", "while", "do", "for", "return", "break", "continue")),
+))
 
 @lru_cache(maxsize=1)
 def load_tables() -> dict:
@@ -210,7 +213,8 @@ class _Compilation:
         f, l, c = self.lexer.current_loc()
         self._add_diag(code, f, l, c, detail=detail, severity=severity, category=category)
 
-    def _report_conversion(self, code: str, expected: GType, value: ExprNode, detail: str) -> None:
+    def _report_conversion(self, code: str, expected: GType, value: ExprNode, detail: str,
+                           *, argument: dict | None = None) -> None:
         target = expected.strip_const()
         actual = value.gtype.strip_const()
         reason = None
@@ -221,7 +225,7 @@ class _Compilation:
                 reason = "callback_signature_mismatch"
                 detail = f"{detail} (callback{name} differs at {difference})"
         self._add_diag(code, *self.lexer.current_loc(), description=reason,
-                       detail=detail, expression=value.source_range())
+                       detail=detail, expression=value.source_range(), argument=argument)
 
     def _add_diag(
         self,
@@ -235,6 +239,7 @@ class _Compilation:
         description: Optional[str] = None,
         expression: dict | None = None,
         failed_call: bool = False,
+        argument: dict | None = None,
     ) -> None:
         if severity == "error" and len(self.errors) >= self.max_errors:
             self._suppressed_errors += 1
@@ -266,6 +271,7 @@ class _Compilation:
             source_line=src_line,
             category=category,
             expression=expression,
+            argument=argument,
             editor_line=editor_line,
         )
         diag.editor_order = len(self.warnings) + len(self.errors)
@@ -814,8 +820,10 @@ class _Compilation:
                         elif isinstance(val_stack[-2], ExprNode):
                             sem_val.statement_layout = expressions.discard_pair(val_stack[-4], val_stack[-2])
                             sem_val.discard_barrier = val_stack[-4].discard_barrier or val_stack[-2].discard_barrier
-                elif 218 <= case_id <= 220 and isinstance(sem_val, ExprNode):
-                    sem_val.first_token = getattr(val_stack[-1], "first_token", None)
+                elif (case_id == 214 or 217 <= case_id <= 220) and isinstance(sem_val, ExprNode):
+                    # Grouping and unary plus reuse their operand. Keep both delimiters
+                    # and any prefix operator without changing the diagnostic cursor.
+                    sem_val.first_token = val_stack[-n_rhs]
                     sem_val.last_token = shifted
                 if (case_id in (185, 216, 218, 219, 220, 250) or 231 <= case_id <= 248):
                     if (isinstance(sem_val, ExprNode) and sem_val.value_layout.encoded_bytes is None
@@ -1710,6 +1718,8 @@ class _Compilation:
                             self._report_conversion(
                                 "e_paramTypeMismatch", ptype, arg,
                                 f"{cname} arg #{idx+1}: expected {ptype.pretty()}, got {arg.gtype.pretty()}",
+                                argument=dict(callee=cname, parameter=idx + 1,
+                                              expected=ptype.pretty(), actual=arg.gtype.pretty()),
                             )
                             break
             ret_t = fn_t.inner if fn_t.inner is not None else self.ts.prim("-")

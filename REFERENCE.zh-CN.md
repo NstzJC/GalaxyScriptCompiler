@@ -63,6 +63,10 @@ GalaxyScriptCompiler MyMap.SC2Map --package-root "D:\StarCraft II" --offline --v
 
 对照编译后端可用 `python -m galaxy_script_compiler.compare_records --code "void F(bool a,bool b){while(a){if(b){breakpoint;break;}}}" --trace`，或传入单个 Galaxy 文件和 `-I`。输出含传统布局、未优化记录、改写轨迹和最终记录。历史字段 `production` 固定为传统布局参照，正式结论请使用普通检查入口。大小和偏移相同也不能证明全部载荷相同。
 
+单个文件或 `--code` 可带 `--function F`，它会启用 `--trace`，将记录轨迹限制在名为 F 的定义中。用 `--function "<global>"` 查看全局初始化。比较范围仍是整个编译单元。在 `initial` 和 `final` 中，跳转补丁的 `target` 保留标签编号，`target_instruction` 给出同一份记录里标签所指的指令编号，无法确定时为 `null`。
+
+函数布局有差异时，`first_unmatched_offset` 提示首个在同一文件、行、列和关键字的所有候选边中都找不到的已知偏移。用从零开始的 `candidate_indices` 查该函数的 `candidate_offsets`。仅在找到同位置候选时提供线索，不推断重复边的一一对应关系，不改变验收结果。
+
 ## 自动化检查
 
 在源码目录运行，或安装后把 `python -m galaxy_script_compiler` 换成 `GalaxyScriptCompiler`。
@@ -93,9 +97,13 @@ python -m galaxy_script_compiler MyMap.SC2Map --offline --verify-compile --expec
 
 诊断中的 `line` 和 `column` 保留报错位置。部分类型错误另附 `expression`，标明需要修改的表达式范围。行和列从 1 起算，结束位置不包含在范围内。`--no-builtin-natives` 关闭原版签名校验，会阻止 `compile_verified` 通过。
 
+`e_paramTypeMismatch` 诊断的 `argument` 包含被调函数 `callee`、从 1 开始的形参序号 `parameter`、期望类型 `expected` 和实际类型 `actual`。生成的触发器脚本优先用函数名和形参序号定位 `argument_origin`。每次调用仅报告首次失败的参数转换。
+
 修复前后各保存一份完整的 `--json` 报告，运行 `python -m galaxy_script_compiler.compare_coverage before.json after.json`。若入口、选稿或已加载的 include 发生变化，跳转丢失或移位，新增了未计量函数，阶段覆盖退步，或新稿未通过前端验收，工具会列出需要复核的项目并退出 1。退出 0 只表示没有发现上述变化，仍要单独看所选验收结果。退出 2 表示报告不可用，摘要不含所需的逐条证据。
 
 完整报告中的 `stats.function_layouts` 逐个列出定义位置和已计量字节数，未知值为 `null`。查看 `stats.unmeasured_functions`、`stats.unmeasured_global_initializers` 对应项的 `blockers` 可定位未完成原因。摘要在 `verification.gaps` 中保留首个阻碍 `first_blocker`，并按受影响记录数列出前五类 `blocker_counts`。比较工具分别列出 `moved_jumps`、`removed_jumps`、`lost_jump_coverage`、`new_unmeasured_jumps` 与无法配对的 `unresolved_jumps`。位置移动是按文件、函数和关键字的唯一候选推断，仍需核对源码。
+
+`jump_offset_bounds` 中的 `first_blocker` 为首个偏移未知的跳转提供排查线索。仅在同一文件、同一函数中有唯一操作与该原因匹配时提供。偏移量仍需通过布局测量确认。
 
 自定义官方库可以继续用于前端检查。严格编译还要求目录构建、依赖图的编辑器摘要及实际加载的官方脚本 SHA-256 与 Build 98370 证据一致。复用 Python `OfficialLibraries` 时请保持地图和 `DocumentInfo` 的依赖声明一致。切换地图或修改依赖后重新创建这个对象。
 

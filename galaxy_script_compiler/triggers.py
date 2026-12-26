@@ -56,12 +56,21 @@ class GeneratedScript:
     localized_identifiers: dict[str, str] = field(default_factory=dict)
     call_sites: dict[int, tuple] = field(default_factory=dict)
 
-    def argument_location(self, line, detail):
-        name, marker, tail = (detail or "").partition(" arg #")
-        index = tail.partition(":")[0]
+    def argument_location(self, line, detail=None, *, argument=None):
         site = self.call_sites.get(line)
-        if marker and site and name == site[0] and index.isdecimal() and 0 < int(index) <= len(site[1]):
-            return site[1][int(index) - 1]
+        if not site:
+            return None
+        if argument is not None:
+            name, index = argument["callee"], argument["parameter"]
+        else:
+            # Compatibility for callers passing a legacy diagnostic string.
+            name, marker, tail = (detail or "").partition(" arg #")
+            number = tail.partition(":")[0]
+            if not marker or not number.isdecimal():
+                return None
+            index = int(number)
+        if name == site[0] and 0 < index <= len(site[1]):
+            return site[1][index - 1]
         return None
 
 

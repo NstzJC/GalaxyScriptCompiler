@@ -58,6 +58,10 @@ Read `source.compile_passes` for each pass and `verification.gaps` for coverage.
 
 For an experimental differential trace, run `python -m galaxy_script_compiler.compare_records --code "void F(bool a,bool b){while(a){if(b){breakpoint;break;}}}" --trace`. You can also pass a standalone Galaxy file and include directories with `-I`. Only the production result determines acceptance. Equal sizes and offsets do not establish equal operands.
 
+For a standalone file or `--code`, `--function F` implies `--trace` and limits the record trace to definitions named F. Use `--function "<global>"` for initializers. The comparison still covers the whole unit. Jump patches in `initial` and `final` keep their label in `target`. Look up `target_instruction` by record ID in the same snapshot to find the instruction behind the label. An unresolved destination is `null`.
+
+For each differing function, `first_unmatched_offset` identifies the first known legacy offset absent from all candidate edges at the same file, line, column and keyword. Its zero-based `candidate_indices` refer to that function's `candidate_offsets`. The hint requires a located candidate and does not pair repeated edges or affect acceptance.
+
 Check StarCraft II Galaxy scripts, maps and mods locally with Python 3.10+ and the standard library. The checker covers the verified frontend rules for SC2Editor Build 98370.
 
 ## For AI agents and CI
@@ -90,9 +94,13 @@ For either UTF-8 JSON format, follow these steps.
 
 Diagnostics keep the original `line` and `column`. Some type errors also provide an `expression` range to locate the offending value. Lines and columns start at 1 and the end is exclusive. Disabling engine signatures with `--no-builtin-natives` prevents `compile_verified` from passing.
 
+An `e_paramTypeMismatch` diagnostic includes `argument` with `callee`, one-based `parameter`, `expected` and `actual` type names. Generated trigger calls use the callee and parameter to locate `argument_origin`. Only the first failed conversion in each call is reported.
+
 Save full `--json` reports before and after an edit, then run `python -m galaxy_script_compiler.compare_coverage before.json after.json`. Exit 1 calls for review of changes to the entry, selected mode or include trace, missing or moved jump sites, new unmeasured functions, regressions in stage coverage, or a failed frontend gate. Exit 0 indicates no such regression was detected. Check the selected verification gate separately. Exit 2 rejects unusable reports, including summaries that lack individual records.
 
 Full reports list definition locations and sizes in `stats.function_layouts`, using `null` for unknown sizes. Inspect `blockers` under `stats.unmeasured_functions` and `stats.unmeasured_global_initializers` for causes. Summaries show `first_blocker` and the top five `blocker_counts` by affected records in `verification.gaps`. Compare `moved_jumps`, `removed_jumps`, `lost_jump_coverage`, `new_unmeasured_jumps` and `unresolved_jumps` separately. A move is inferred from a unique candidate in the same file and function with the same keyword. Review source changes to confirm it.
+
+The `jump_offset_bounds` gap may include `first_blocker` for its first unknown jump. This is a unique operation with the same reason in the same file and function. It is a lead for investigation. The offset remains unknown until the layout is measured.
 
 Custom official libraries remain usable for frontend checks. Compile verification also requires a matching catalog build, dependency graph editor hash and SHA-256 evidence for loaded official scripts. Recreate Python `OfficialLibraries` when switching maps or editing dependency declarations in `DocumentInfo`.
 

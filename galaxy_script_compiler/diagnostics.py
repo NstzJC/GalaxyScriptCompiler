@@ -490,6 +490,7 @@ class Diagnostic:
     editor_order: int | None = None  # Interleave errors and warnings in one compilation
     editor_code: str | None = None  # Parser error before checker-only recovery
     argument_origin: dict | None = None  # Specific parameter inside the generating call
+    argument: dict | None = None  # Typed call-site metadata, indexed from one
 
     def to_dict(self) -> dict:
         d = asdict(self)
@@ -513,6 +514,8 @@ class Diagnostic:
             del d["editor_order"]
         if d["editor_code"] is None:
             del d["editor_code"]
+        if d["argument"] is None:
+            del d["argument"]
         if d["argument_origin"] is None:
             del d["argument_origin"]
         return d
@@ -552,6 +555,11 @@ def _clip_diagnostic(row: dict) -> bool:
         if len(text) > SUMMARY_DETAIL_LENGTH:
             row[field_name] = text[:SUMMARY_DETAIL_LENGTH - 1] + "…"
             shortened = True
+    argument = row.get("argument", {})
+    for key in ("callee", "expected", "actual"):
+        if len(argument.get(key, "")) > SUMMARY_DETAIL_LENGTH:
+            argument[key] = argument[key][:SUMMARY_DETAIL_LENGTH - 1] + "…"
+            shortened = True
     return shortened
 
 
@@ -578,6 +586,21 @@ def _layout_gap(name: str, count: int, records: list[dict]) -> dict:
             dict(reason=k[0], operation=k[1], count=occurrences[k], records=affected[k]) for k in top
         ]
     return gap
+
+
+def _jump_blocker(site: dict, records) -> dict | None:
+    """A same-function lead, never evidence of an actual jump distance."""
+    file, function, reason = (site.get(key) for key in ("file", "function", "reason"))
+    if not file or not function or not reason:
+        return None
+    matches = [r for r in records if r.get("file") == file and r.get("function") == function]
+    if len(matches) != 1:
+        return None
+    causes = [b for b in matches[0].get("blockers", ())
+              if b.get("file") == file and b.get("reason") == reason]
+    if len(causes) == 1 and causes[0].get("count", 1) == 1:
+        return dict(causes[0], function=function)
+    return None
 
 
 @dataclass
@@ -716,6 +739,9 @@ class CheckResult:
             gap = {"id": "jump_offset_bounds"}
             if missing:
                 gap.update(count=len(missing), first=missing[0])
+                lead = _jump_blocker(missing[0], self.stats.get("unmeasured_functions", ()))
+                if lead:
+                    gap["first_blocker"] = lead
             gaps.append(gap)
         image = self.stats.get("bytecode", {})
         for name in ("unmeasured_functions", "unmeasured_global_initializers"):
