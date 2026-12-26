@@ -306,7 +306,7 @@ def guarded_body(keyword, condition, body, otherwise, inverted):
     early = body.last_opcode in (66, 111, 112, 113, 114, 11, 12, 13, 14, 15, 130, 131, 132, 133)
     pending = _Join(keyword, width + body.encoded_bytes, otherwise.encoded_bytes,
                     total - width, else_sites=1, shared=shared, early_return_copy=early,
-                    condition=test, inverted=inverted, else_guard=guard)
+                    condition=test, inverted=inverted, else_guard=guard, then_tail=body.tail or ())
     return Layout(join=pending, sites=_patch(keyword, None, "unknown_join").sites + otherwise.sites,
                   first_opcode=_test_start(test), starts_packed_test=86 <= head.opcode <= 91,
                   leading_raw=head.leading_raw, load_local=head.load_local, reload_pair=head.reload_pair)
