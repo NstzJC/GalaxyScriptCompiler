@@ -17,7 +17,7 @@ from .mpq import MPQArchive
 from .official import OfficialLibraries, bounded_package_root, is_map
 from .source_text import decode_source
 
-__version__ = "0.7.0"
+__version__ = "0.7.1"
 
 __all__ = [
     "__version__",

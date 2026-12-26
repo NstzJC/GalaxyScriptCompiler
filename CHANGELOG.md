@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.7.1]
+
+- Fix branch size estimates for terminal indexed stores. Cover guarded returns, folded base offsets and pre-test loop back edges.
+- Include grouping and unary operators in diagnostic expression spans. Report typed parameter mismatches and use them to locate trigger parameters.
+- Identify a unique matching local blocker for unmeasured jumps. Trace individual standalone functions and show label destinations and unmatched offsets in `compare_records`.
+- Thanks to [@worcher](https://github.com/worcher) for the initial fixes, diagnostics, tracing features and regression tests in [#1](https://github.com/NstzJC/GalaxyScriptCompiler/pull/1).
 - Change the license for original code and documentation from GPL-3.0 to Apache-2.0. Include a bilingual NOTICE in source archives and wheels clarifying that Blizzard retains all rights to its bundled libraries and game materials.
 
 ## [0.7.0]
